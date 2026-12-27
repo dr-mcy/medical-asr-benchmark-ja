@@ -1,0 +1,152 @@
+{"id": "HA-001", "domain": "headache", "role": "doctor", "text": "今回の頭痛は、片頭痛の可能性が高いと考えています。", "terms": ["片頭痛"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-002", "domain": "headache", "role": "doctor", "text": "頭の片側がズキズキ痛んで、吐き気を伴うのが片頭痛の典型的な特徴です。", "terms": ["片頭痛"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-003", "domain": "headache", "role": "doctor", "text": "緊張型頭痛は、頭全体が締め付けられるような痛みが特徴です。", "terms": ["緊張型頭痛"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-004", "domain": "headache", "role": "doctor", "text": "群発頭痛では、片方の目の奥に激烈な痛みが起こり、涙や鼻水を伴います。", "terms": ["群発頭痛"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-005", "domain": "headache", "role": "doctor", "text": "痛み止めを月に10日以上飲んでいると、薬剤の使用過多による頭痛を起こすことがあります。", "terms": ["薬剤の使用過多による頭痛"], "drugs": [], "numbers": ["10日"], "negations": [], "laterality": []}
+{"id": "HA-006", "domain": "headache", "role": "doctor", "text": "予防薬として、ガルカネズマブを月に1回皮下注射する方法があります。", "terms": [], "drugs": ["ガルカネズマブ"], "numbers": ["1回"], "negations": [], "laterality": []}
+{"id": "HA-007", "domain": "headache", "role": "doctor", "text": "フレマネズマブは、月1回または3か月に1回の投与を選べます。", "terms": [], "drugs": ["フレマネズマブ"], "numbers": ["1回", "3か月", "1回"], "negations": [], "laterality": []}
+{"id": "HA-008", "domain": "headache", "role": "doctor", "text": "エレヌマブは、CGRPの受容体を阻害する抗体薬です。", "terms": ["CGRP"], "drugs": ["エレヌマブ"], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-009", "domain": "headache", "role": "doctor", "text": "ガルカネズマブとフレマネズマブは、CGRPそのものに結合する抗体薬です。", "terms": ["CGRP"], "drugs": ["ガルカネズマブ", "フレマネズマブ"], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-010", "domain": "headache", "role": "doctor", "text": "発作時の薬として、スマトリプタンを50ミリグラム、頭痛が始まったら1錠飲んでください。", "terms": [], "drugs": ["スマトリプタン"], "numbers": ["50ミリグラム", "1錠"], "negations": [], "laterality": []}
+{"id": "HA-011", "domain": "headache", "role": "doctor", "text": "ゾルミトリプタンには、口の中で溶けるタイプもあります。", "terms": [], "drugs": ["ゾルミトリプタン"], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-012", "domain": "headache", "role": "doctor", "text": "リザトリプタンを飲んで2時間たっても効かなければ、もう1錠追加できます。", "terms": [], "drugs": ["リザトリプタン"], "numbers": ["2時間", "1錠"], "negations": [], "laterality": []}
+{"id": "HA-013", "domain": "headache", "role": "doctor", "text": "エレトリプタンは、ほかのトリプタンが効きにくい方に試すことがあります。", "terms": ["トリプタン"], "drugs": ["エレトリプタン"], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-014", "domain": "headache", "role": "doctor", "text": "ナラトリプタンは、効果がゆっくり出て、持続が長い薬です。", "terms": [], "drugs": ["ナラトリプタン"], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-015", "domain": "headache", "role": "doctor", "text": "ラスミジタンは血管を収縮させないので、心臓や血管の病気がある方でも検討できます。", "terms": [], "drugs": ["ラスミジタン"], "numbers": [], "negations": ["ない"], "laterality": []}
+{"id": "HA-016", "domain": "headache", "role": "doctor", "text": "前兆のある片頭痛では、閃輝暗点というギザギザした光が見える症状が出ます。", "terms": ["片頭痛", "閃輝暗点"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-017", "domain": "headache", "role": "doctor", "text": "光や音がつらいときは、暗くて静かな部屋で休んでください。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-018", "domain": "headache", "role": "doctor", "text": "頭痛ダイアリーに、痛みが出た日と飲んだ薬を記録してください。", "terms": ["頭痛ダイアリー"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-019", "domain": "headache", "role": "doctor", "text": "予防薬として、プロプラノロールを1日2回、1回10ミリグラムから始めます。", "terms": [], "drugs": ["プロプラノロール"], "numbers": ["1日", "2回", "1回", "10ミリグラム"], "negations": [], "laterality": []}
+{"id": "HA-020", "domain": "headache", "role": "doctor", "text": "バルプロ酸は、妊娠の可能性がある女性には原則として使いません。", "terms": [], "drugs": ["バルプロ酸"], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "HA-021", "domain": "headache", "role": "doctor", "text": "突然の激しい痛みは、くも膜下出血を疑います。", "terms": ["くも膜下出血"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-022", "domain": "headache", "role": "doctor", "text": "発熱や項部硬直はありませんので、髄膜炎の可能性は低いです。", "terms": ["項部硬直", "髄膜炎"], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "HA-023", "domain": "headache", "role": "doctor", "text": "ロキソプロフェンやアセトアミノフェンは、月に10日未満にとどめてください。", "terms": [], "drugs": ["ロキソプロフェン", "アセトアミノフェン"], "numbers": ["10日"], "negations": [], "laterality": []}
+{"id": "HA-024", "domain": "headache", "role": "patient", "text": "頭の右側がズキズキして、吐き気もあります。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": ["右"]}
+{"id": "HA-025", "domain": "headache", "role": "patient", "text": "光がまぶしくて、目を開けていられません。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "HA-026", "domain": "headache", "role": "patient", "text": "痛み止めは、ほとんど毎日飲んでいます。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-027", "domain": "headache", "role": "patient", "text": "吐き気はありませんが、頭がずっと重いです。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "HA-028", "domain": "headache", "role": "patient", "text": "薬を飲むと、30分ぐらいで楽になります。", "terms": [], "drugs": [], "numbers": ["30分"], "negations": [], "laterality": []}
+{"id": "HA-029", "domain": "headache", "role": "patient", "text": "目の奥が痛くて、左の目から涙が出ます。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": ["左"]}
+{"id": "HA-030", "domain": "headache", "role": "patient", "text": "頭痛の前に、視界にギザギザした光が見えます。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "HA-031", "domain": "headache", "role": "patient", "text": "市販の薬は飲んでいません。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "HA-032", "domain": "headache", "role": "patient", "text": "肩こりがひどくて、頭が締め付けられる感じがします。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-001", "domain": "dementia", "role": "doctor", "text": "検査の結果、アルツハイマー型認知症の初期と考えられます。", "terms": ["アルツハイマー型認知症"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-002", "domain": "dementia", "role": "doctor", "text": "ドネペジルは、まず3ミリグラムから始めて、2週間後に5ミリグラムへ増やします。", "terms": [], "drugs": ["ドネペジル"], "numbers": ["3ミリグラム", "2週間", "5ミリグラム"], "negations": [], "laterality": []}
+{"id": "DM-003", "domain": "dementia", "role": "doctor", "text": "ガランタミンは、1日2回、朝と夕に飲む薬です。", "terms": [], "drugs": ["ガランタミン"], "numbers": ["1日", "2回"], "negations": [], "laterality": []}
+{"id": "DM-004", "domain": "dementia", "role": "doctor", "text": "リバスチグミンは貼り薬で、1日1回貼り替えます。", "terms": [], "drugs": ["リバスチグミン"], "numbers": ["1日", "1回"], "negations": [], "laterality": []}
+{"id": "DM-005", "domain": "dementia", "role": "doctor", "text": "メマンチンは、中等度から高度のアルツハイマー型認知症に使います。", "terms": ["アルツハイマー型認知症"], "drugs": ["メマンチン"], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-006", "domain": "dementia", "role": "doctor", "text": "レカネマブは、脳にたまったアミロイドβを取り除く点滴の薬です。", "terms": ["アミロイドβ"], "drugs": ["レカネマブ"], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-007", "domain": "dementia", "role": "doctor", "text": "レカネマブは、2週間に1回、約1時間かけて点滴します。", "terms": [], "drugs": ["レカネマブ"], "numbers": ["2週間", "1回", "1時間"], "negations": [], "laterality": []}
+{"id": "DM-008", "domain": "dementia", "role": "doctor", "text": "ドナネマブは、4週間に1回の点滴で、アミロイドPETで蓄積が確認された方が対象です。", "terms": ["アミロイドPET"], "drugs": ["ドナネマブ"], "numbers": ["4週間", "1回"], "negations": [], "laterality": []}
+{"id": "DM-009", "domain": "dementia", "role": "doctor", "text": "治療の前に、MRIで脳の出血や浮腫がないか確認します。", "terms": ["MRI"], "drugs": [], "numbers": [], "negations": ["ない"], "laterality": []}
+{"id": "DM-010", "domain": "dementia", "role": "doctor", "text": "レビー小体型認知症では、幻視やパーキンソン症状が見られます。", "terms": ["レビー小体型認知症", "幻視", "パーキンソン症状"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-011", "domain": "dementia", "role": "doctor", "text": "前頭側頭型認知症は、性格の変化や行動の変化が目立ちます。", "terms": ["前頭側頭型認知症"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-012", "domain": "dementia", "role": "doctor", "text": "血管性認知症は、脳梗塞や脳出血が原因になります。", "terms": ["血管性認知症", "脳梗塞", "脳出血"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-013", "domain": "dementia", "role": "doctor", "text": "軽度認知障害は、日常生活は自立していますが、物忘れが目立つ状態です。", "terms": ["軽度認知障害"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-014", "domain": "dementia", "role": "doctor", "text": "今日は、MMSEと長谷川式の検査をさせてください。", "terms": ["MMSE", "長谷川式"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-015", "domain": "dementia", "role": "doctor", "text": "今日の日付と、ここがどこか、わかりますか。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-016", "domain": "dementia", "role": "doctor", "text": "3つの言葉を言いますので、あとで思い出してください。", "terms": [], "drugs": [], "numbers": ["3つ"], "negations": [], "laterality": []}
+{"id": "DM-017", "domain": "dementia", "role": "doctor", "text": "100から7を順番に引いていってください。", "terms": [], "drugs": [], "numbers": ["100", "7"], "negations": [], "laterality": []}
+{"id": "DM-018", "domain": "dementia", "role": "doctor", "text": "DATスキャンで、線条体への集積が低下していました。", "terms": ["DATスキャン", "線条体"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-019", "domain": "dementia", "role": "doctor", "text": "SPECTで、頭頂葉と後部帯状回の血流低下が見られます。", "terms": ["SPECT"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-020", "domain": "dementia", "role": "doctor", "text": "せん妄を防ぐために、昼夜のリズムを整えましょう。", "terms": ["せん妄"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-021", "domain": "dementia", "role": "patient", "text": "最近、同じことを何度も聞いてしまいます。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "DM-022", "domain": "dementia", "role": "patient", "text": "財布をどこに置いたか、思い出せないことが増えました。", "terms": [], "drugs": [], "numbers": [], "negations": ["ない"], "laterality": []}
+{"id": "DM-023", "domain": "dementia", "role": "patient", "text": "夜中に、誰もいないのに人が立っていると言います。", "terms": [], "drugs": [], "numbers": [], "negations": ["ない"], "laterality": []}
+{"id": "DM-024", "domain": "dementia", "role": "patient", "text": "食事は自分で食べられますが、薬の管理はできません。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "DM-025", "domain": "dementia", "role": "patient", "text": "去年の10月ごろから、物忘れが目立つようになりました。", "terms": [], "drugs": [], "numbers": ["10月"], "negations": [], "laterality": []}
+{"id": "DM-026", "domain": "dementia", "role": "patient", "text": "日付は、わかりません。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "NS-001", "domain": "neurosurgery", "role": "doctor", "text": "頭部CTで、右の慢性硬膜下血腫を認めます。", "terms": ["CT", "慢性硬膜下血腫"], "drugs": [], "numbers": [], "negations": [], "laterality": ["右"]}
+{"id": "NS-002", "domain": "neurosurgery", "role": "doctor", "text": "血腫が脳を圧迫しているため、穿頭ドレナージ術をお勧めします。", "terms": ["穿頭ドレナージ術"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NS-003", "domain": "neurosurgery", "role": "doctor", "text": "MRAで、左の内頸動脈に4ミリの脳動脈瘤が見つかりました。", "terms": ["MRA", "内頸動脈", "脳動脈瘤"], "drugs": [], "numbers": ["4ミリ"], "negations": [], "laterality": ["左"]}
+{"id": "NS-004", "domain": "neurosurgery", "role": "doctor", "text": "動脈瘤の治療には、コイル塞栓術とクリッピング術があります。", "terms": ["コイル塞栓術", "クリッピング術"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NS-005", "domain": "neurosurgery", "role": "doctor", "text": "破裂していない小さな動脈瘤は、経過観察とすることもあります。", "terms": [], "drugs": [], "numbers": [], "negations": ["ない"], "laterality": []}
+{"id": "NS-006", "domain": "neurosurgery", "role": "doctor", "text": "脳腫瘍は、MRIの造影検査で大きさと場所を詳しく調べます。", "terms": ["脳腫瘍", "MRI"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NS-007", "domain": "neurosurgery", "role": "doctor", "text": "髄膜腫は良性のことが多く、ゆっくり大きくなります。", "terms": ["髄膜腫"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NS-008", "domain": "neurosurgery", "role": "doctor", "text": "水頭症があるため、脳室腹腔シャント術を検討します。", "terms": ["水頭症", "脳室腹腔シャント術"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NS-009", "domain": "neurosurgery", "role": "doctor", "text": "正常圧水頭症では、歩行障害、認知症、尿失禁の3つが特徴です。", "terms": ["正常圧水頭症"], "drugs": [], "numbers": ["3つ"], "negations": [], "laterality": []}
+{"id": "NS-010", "domain": "neurosurgery", "role": "doctor", "text": "髄液漏出が疑われるときは、起立性頭痛の有無を詳しくお聞きします。", "terms": ["髄液漏出", "起立性頭痛"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NS-011", "domain": "neurosurgery", "role": "doctor", "text": "手術は全身麻酔で、約3時間かかります。", "terms": [], "drugs": [], "numbers": ["3時間"], "negations": [], "laterality": []}
+{"id": "NS-012", "domain": "neurosurgery", "role": "doctor", "text": "手術のあとは、1週間ほど入院していただきます。", "terms": [], "drugs": [], "numbers": ["1週間"], "negations": [], "laterality": []}
+{"id": "NS-013", "domain": "neurosurgery", "role": "doctor", "text": "頭を強く打っていますので、念のため頭部CTを撮影します。", "terms": ["CT"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NS-014", "domain": "neurosurgery", "role": "doctor", "text": "下垂体腫瘍が視神経を圧迫して、視野が欠けています。", "terms": ["下垂体腫瘍", "視神経"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NS-015", "domain": "neurosurgery", "role": "doctor", "text": "三叉神経痛には、カルバマゼピンが効果的です。", "terms": ["三叉神経痛"], "drugs": ["カルバマゼピン"], "numbers": [], "negations": [], "laterality": []}
+{"id": "NS-016", "domain": "neurosurgery", "role": "doctor", "text": "抗血栓薬を飲んでいる方は、手術の前に休薬が必要です。", "terms": ["抗血栓薬"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NS-017", "domain": "neurosurgery", "role": "doctor", "text": "手術の前に、デキサメタゾンで脳浮腫を軽くします。", "terms": ["脳浮腫"], "drugs": ["デキサメタゾン"], "numbers": [], "negations": [], "laterality": []}
+{"id": "NS-018", "domain": "neurosurgery", "role": "doctor", "text": "頭蓋内の圧が高いときは、マンニトールの点滴を行います。", "terms": ["頭蓋内"], "drugs": ["マンニトール"], "numbers": [], "negations": [], "laterality": []}
+{"id": "ST-001", "domain": "stroke", "role": "doctor", "text": "拡散強調画像で、左の中大脳動脈領域に新しい脳梗塞を認めます。", "terms": ["拡散強調画像", "中大脳動脈", "脳梗塞"], "drugs": [], "numbers": [], "negations": [], "laterality": ["左"]}
+{"id": "ST-002", "domain": "stroke", "role": "doctor", "text": "発症から4時間半以内なので、アルテプラーゼによる血栓溶解療法の適応です。", "terms": ["血栓溶解療法"], "drugs": ["アルテプラーゼ"], "numbers": ["4時間"], "negations": [], "laterality": []}
+{"id": "ST-003", "domain": "stroke", "role": "doctor", "text": "発症時刻がわからない場合は、FLAIRと拡散強調画像の差を確認します。", "terms": ["FLAIR", "拡散強調画像"], "drugs": [], "numbers": [], "negations": ["ない"], "laterality": []}
+{"id": "ST-004", "domain": "stroke", "role": "doctor", "text": "頸動脈エコーで、右の内頸動脈に高度な狭窄を認めます。", "terms": ["頸動脈エコー", "内頸動脈"], "drugs": [], "numbers": [], "negations": [], "laterality": ["右"]}
+{"id": "ST-005", "domain": "stroke", "role": "doctor", "text": "心房細動があるので、アピキサバンなどの抗凝固薬を始めます。", "terms": ["心房細動", "抗凝固薬"], "drugs": ["アピキサバン"], "numbers": [], "negations": [], "laterality": []}
+{"id": "ST-006", "domain": "stroke", "role": "doctor", "text": "アピキサバンは、1日2回、1回5ミリグラムです。", "terms": [], "drugs": ["アピキサバン"], "numbers": ["1日", "2回", "1回", "5ミリグラム"], "negations": [], "laterality": []}
+{"id": "ST-007", "domain": "stroke", "role": "doctor", "text": "エドキサバンは1日1回で、60ミリグラムまたは30ミリグラムを飲みます。", "terms": [], "drugs": ["エドキサバン"], "numbers": ["1日", "1回", "60ミリグラム", "30ミリグラム"], "negations": [], "laterality": []}
+{"id": "ST-008", "domain": "stroke", "role": "doctor", "text": "ワルファリンを飲んでいる方は、納豆を食べてはいけません。", "terms": [], "drugs": ["ワルファリン"], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "ST-009", "domain": "stroke", "role": "doctor", "text": "ワルファリンは、1日1回、夕食後に半錠飲んでください。", "terms": [], "drugs": ["ワルファリン"], "numbers": ["1日", "1回", "半錠"], "negations": [], "laterality": []}
+{"id": "ST-010", "domain": "stroke", "role": "doctor", "text": "脳梗塞の再発予防には、アスピリンやクロピドグレルなどの抗血小板薬を使います。", "terms": ["脳梗塞", "抗血小板薬"], "drugs": ["アスピリン", "クロピドグレル"], "numbers": [], "negations": [], "laterality": []}
+{"id": "ST-011", "domain": "stroke", "role": "doctor", "text": "シロスタゾールは、脳梗塞の再発予防に使う抗血小板薬です。", "terms": ["脳梗塞", "抗血小板薬"], "drugs": ["シロスタゾール"], "numbers": [], "negations": [], "laterality": []}
+{"id": "ST-012", "domain": "stroke", "role": "doctor", "text": "一過性脳虚血発作のあとは、早く脳梗塞になる危険があります。", "terms": ["一過性脳虚血発作", "脳梗塞"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "ST-013", "domain": "stroke", "role": "doctor", "text": "血圧を、上が130、下が80未満に保ってください。", "terms": [], "drugs": [], "numbers": ["130", "80"], "negations": [], "laterality": []}
+{"id": "ST-014", "domain": "stroke", "role": "doctor", "text": "脳出血のあとは、血圧を厳密に管理することが大切です。", "terms": ["脳出血"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "ST-015", "domain": "stroke", "role": "doctor", "text": "突然ろれつが回らない、顔がゆがむ、片方の手足が動かないときは、すぐに救急車を呼んでください。", "terms": [], "drugs": [], "numbers": [], "negations": ["ない", "ない"], "laterality": []}
+{"id": "ST-016", "domain": "stroke", "role": "doctor", "text": "構音障害はありますが、失語はありません。", "terms": ["構音障害", "失語"], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "ST-017", "domain": "stroke", "role": "doctor", "text": "リバーロキサバンとダビガトランも、心房細動の治療に使えます。", "terms": ["心房細動"], "drugs": ["リバーロキサバン", "ダビガトラン"], "numbers": [], "negations": [], "laterality": []}
+{"id": "ST-018", "domain": "stroke", "role": "patient", "text": "朝起きたら、右の手足に力が入りませんでした。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": ["右"]}
+{"id": "ST-019", "domain": "stroke", "role": "patient", "text": "言葉が出てこなくて、話せません。", "terms": [], "drugs": [], "numbers": [], "negations": ["なく", "ません"], "laterality": []}
+{"id": "ST-020", "domain": "stroke", "role": "patient", "text": "左の手がしびれて、箸が持てません。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": ["左"]}
+{"id": "ST-021", "domain": "stroke", "role": "patient", "text": "急に片方の目が見えなくなって、数分で戻りました。", "terms": [], "drugs": [], "numbers": [], "negations": ["なく"], "laterality": []}
+{"id": "ST-022", "domain": "stroke", "role": "patient", "text": "血をサラサラにする薬は、飲み忘れていません。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "ST-023", "domain": "stroke", "role": "patient", "text": "納豆は、食べていません。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "EP-001", "domain": "epilepsy", "role": "doctor", "text": "てんかんの発作は、脳の神経細胞が過剰に興奮して起こります。", "terms": ["てんかん"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "EP-002", "domain": "epilepsy", "role": "doctor", "text": "意識が途切れてぼんやりする発作は、焦点起始発作の可能性があります。", "terms": ["焦点起始発作"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "EP-003", "domain": "epilepsy", "role": "doctor", "text": "全身がけいれんするのは、強直間代発作です。", "terms": ["けいれん", "強直間代発作"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "EP-004", "domain": "epilepsy", "role": "doctor", "text": "小児では、数秒間ぼんやりする欠神発作が見られます。", "terms": ["欠神発作"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "EP-005", "domain": "epilepsy", "role": "doctor", "text": "脳波で、左側頭部にてんかん性の異常波を認めます。", "terms": ["脳波", "てんかん"], "drugs": [], "numbers": [], "negations": [], "laterality": ["左"]}
+{"id": "EP-006", "domain": "epilepsy", "role": "doctor", "text": "レベチラセタムを、1日2回、1回500ミリグラムから始めます。", "terms": [], "drugs": ["レベチラセタム"], "numbers": ["1日", "2回", "1回", "500ミリグラム"], "negations": [], "laterality": []}
+{"id": "EP-007", "domain": "epilepsy", "role": "doctor", "text": "ラモトリギンは、発疹が出ることがあるので、ゆっくり増量します。", "terms": [], "drugs": ["ラモトリギン"], "numbers": [], "negations": [], "laterality": []}
+{"id": "EP-008", "domain": "epilepsy", "role": "doctor", "text": "カルバマゼピンを飲んでいる間は、車の運転をしてはいけません。", "terms": [], "drugs": ["カルバマゼピン"], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "EP-009", "domain": "epilepsy", "role": "doctor", "text": "ラコサミドは、1日2回、50ミリグラムから開始します。", "terms": [], "drugs": ["ラコサミド"], "numbers": ["1日", "2回", "50ミリグラム"], "negations": [], "laterality": []}
+{"id": "EP-010", "domain": "epilepsy", "role": "doctor", "text": "ペランパネルは寝る前に1回飲む薬で、ふらつきやいらいらに注意が必要です。", "terms": [], "drugs": ["ペランパネル"], "numbers": ["1回"], "negations": [], "laterality": []}
+{"id": "EP-011", "domain": "epilepsy", "role": "doctor", "text": "けいれんが5分以上続くときは、ジアゼパムの座薬を使ってください。", "terms": ["けいれん"], "drugs": ["ジアゼパム"], "numbers": ["5分"], "negations": [], "laterality": []}
+{"id": "EP-012", "domain": "epilepsy", "role": "doctor", "text": "フェニトインは、血中濃度を測りながら調整します。", "terms": ["血中濃度"], "drugs": ["フェニトイン"], "numbers": [], "negations": [], "laterality": []}
+{"id": "EP-013", "domain": "epilepsy", "role": "doctor", "text": "発熱に伴う熱性けいれんは、多くの場合、てんかんではありません。", "terms": ["熱性けいれん", "てんかん"], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "EP-014", "domain": "epilepsy", "role": "patient", "text": "発作は、この3か月間で2回ありました。", "terms": [], "drugs": [], "numbers": ["3か月", "2回"], "negations": [], "laterality": []}
+{"id": "EP-015", "domain": "epilepsy", "role": "patient", "text": "発作の前に、変な匂いを感じます。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "EP-016", "domain": "epilepsy", "role": "patient", "text": "薬は、毎日きちんと飲んでいます。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NL-001", "domain": "neurology", "role": "doctor", "text": "右の膝の腱反射が亢進しています。", "terms": ["腱反射"], "drugs": [], "numbers": [], "negations": [], "laterality": ["右"]}
+{"id": "NL-002", "domain": "neurology", "role": "doctor", "text": "左足のバビンスキー徴候は陽性です。", "terms": ["バビンスキー徴候"], "drugs": [], "numbers": [], "negations": [], "laterality": ["左"]}
+{"id": "NL-003", "domain": "neurology", "role": "doctor", "text": "項部硬直はありません。", "terms": ["項部硬直"], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "NL-004", "domain": "neurology", "role": "doctor", "text": "注視したときに、水平方向の眼振を認めます。", "terms": ["眼振"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NL-005", "domain": "neurology", "role": "doctor", "text": "構音障害があり、言葉がもつれています。", "terms": ["構音障害"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NL-006", "domain": "neurology", "role": "doctor", "text": "左の顔面と左の上下肢に、片麻痺があります。", "terms": ["片麻痺"], "drugs": [], "numbers": [], "negations": [], "laterality": ["左", "左"]}
+{"id": "NL-007", "domain": "neurology", "role": "doctor", "text": "両側の足の感覚が低下しています。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": ["両"]}
+{"id": "NL-008", "domain": "neurology", "role": "doctor", "text": "目を閉じて、両手を前に出してください。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": ["両"]}
+{"id": "NL-009", "domain": "neurology", "role": "doctor", "text": "右手の指で、鼻の頭を触ってください。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": ["右"]}
+{"id": "NL-010", "domain": "neurology", "role": "doctor", "text": "かかとからつま先をつけて、まっすぐ歩いてください。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NL-011", "domain": "neurology", "role": "doctor", "text": "複視は、右を見たときに強くなります。", "terms": ["複視"], "drugs": [], "numbers": [], "negations": [], "laterality": ["右"]}
+{"id": "NL-012", "domain": "neurology", "role": "doctor", "text": "パーキンソン病では、安静時の振戦、筋強剛、動作緩慢が見られます。", "terms": ["パーキンソン病", "振戦", "筋強剛", "動作緩慢"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NL-013", "domain": "neurology", "role": "doctor", "text": "本態性振戦は、手を動かしたときに震えが強くなります。", "terms": ["本態性振戦"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NL-014", "domain": "neurology", "role": "doctor", "text": "重症筋無力症では、夕方になると瞼が下がりやすくなります。", "terms": ["重症筋無力症"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NL-015", "domain": "neurology", "role": "doctor", "text": "嚥下障害があるので、とろみをつけて食事をしてください。", "terms": ["嚥下障害"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NL-016", "domain": "neurology", "role": "doctor", "text": "ギラン・バレー症候群は、手足の力が急に入らなくなる病気です。", "terms": ["ギラン・バレー症候群"], "drugs": [], "numbers": [], "negations": ["なく"], "laterality": []}
+{"id": "NL-017", "domain": "neurology", "role": "doctor", "text": "多発性硬化症は、再発を繰り返す脱髄疾患です。", "terms": ["多発性硬化症", "脱髄疾患"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NL-018", "domain": "neurology", "role": "doctor", "text": "腱反射は正常で、病的反射はありません。", "terms": ["腱反射", "病的反射"], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "NL-019", "domain": "neurology", "role": "doctor", "text": "両側の腱反射が低下しています。", "terms": ["腱反射"], "drugs": [], "numbers": [], "negations": [], "laterality": ["両"]}
+{"id": "NL-020", "domain": "neurology", "role": "doctor", "text": "左右差はありません。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": ["左右"]}
+{"id": "NL-021", "domain": "neurology", "role": "doctor", "text": "レボドパは、1日3回、食後に飲んでください。", "terms": [], "drugs": ["レボドパ"], "numbers": ["1日", "3回"], "negations": [], "laterality": []}
+{"id": "NL-022", "domain": "neurology", "role": "patient", "text": "左の手足がしびれて、力が入りにくいです。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": ["左"]}
+{"id": "NL-023", "domain": "neurology", "role": "patient", "text": "歩くと、ふらふらします。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NL-024", "domain": "neurology", "role": "patient", "text": "ものが二つに見えます。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "NL-025", "domain": "neurology", "role": "patient", "text": "右の足は動きますが、左の足が動きません。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": ["右", "左"]}
+{"id": "CT-001", "domain": "contrast", "role": "doctor", "text": "麻痺があります。", "terms": ["麻痺"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "CT-002", "domain": "contrast", "role": "doctor", "text": "麻痺はありません。", "terms": ["麻痺"], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "CT-003", "domain": "contrast", "role": "doctor", "text": "右に麻痺があります。", "terms": ["麻痺"], "drugs": [], "numbers": [], "negations": [], "laterality": ["右"]}
+{"id": "CT-004", "domain": "contrast", "role": "doctor", "text": "左に麻痺があります。", "terms": ["麻痺"], "drugs": [], "numbers": [], "negations": [], "laterality": ["左"]}
+{"id": "CT-005", "domain": "contrast", "role": "patient", "text": "けいれんがありました。", "terms": ["けいれん"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "CT-006", "domain": "contrast", "role": "patient", "text": "けいれんはありませんでした。", "terms": ["けいれん"], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "CT-007", "domain": "contrast", "role": "patient", "text": "頭を打ちました。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "CT-008", "domain": "contrast", "role": "patient", "text": "頭は打っていません。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "CT-009", "domain": "contrast", "role": "patient", "text": "薬を飲み忘れました。", "terms": [], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "CT-010", "domain": "contrast", "role": "patient", "text": "薬は飲み忘れていません。", "terms": [], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}
+{"id": "CT-011", "domain": "contrast", "role": "doctor", "text": "意識は清明で、見当識障害があります。", "terms": ["見当識障害"], "drugs": [], "numbers": [], "negations": [], "laterality": []}
+{"id": "CT-012", "domain": "contrast", "role": "doctor", "text": "意識は清明で、見当識障害はありません。", "terms": ["見当識障害"], "drugs": [], "numbers": [], "negations": ["ません"], "laterality": []}

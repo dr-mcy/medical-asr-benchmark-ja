@@ -1,0 +1,10 @@
+engine,set,metric,before,after
+chibi-fp32:stream,UN,num_miss,19,20
+chibi-int8:stream,UN,num_miss,19,20
+kanaria-q8,U2,num_miss,10,11
+kanaria-q8,U2,num_extra,4,5
+kanaria-q8,U2,critical,17,18
+kanaria-q8,U,num_miss,20,21
+kanaria-q8,U,num_extra,8,9
+kanaria-q8,U,critical,33,34
+whisper-small-cpu,UN,num_miss,9,10

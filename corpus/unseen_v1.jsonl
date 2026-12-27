@@ -1,0 +1,48 @@
+{"id": "U-001", "domain": "drug", "text": "ロキソプロフェン60ミリグラムを1日3回、食後に飲んでください。", "terms": [], "drugs": ["ロキソプロフェン"], "numbers": ["60ミリグラム", "1日", "3回"], "laterality": [], "voices": ["Kyoko", "Rocko"], "max_jaccard": 0.364}
+{"id": "U-002", "domain": "drug", "text": "アムロジピンを5ミリグラムから2.5ミリグラムに減らします。", "terms": [], "drugs": ["アムロジピン"], "numbers": ["5ミリグラム", "2.5ミリグラム"], "laterality": [], "voices": ["Eddy", "Sandy"], "max_jaccard": 0.158}
+{"id": "U-003", "domain": "drug", "text": "メトホルミンは検査の前日から中止してください。", "terms": [], "drugs": ["メトホルミン"], "numbers": [], "laterality": [], "voices": ["Reed", "Shelley"], "max_jaccard": 0.133}
+{"id": "U-004", "domain": "drug", "text": "ワルファリンを飲んでいるので、納豆は控えてください。", "terms": [], "drugs": ["ワルファリン"], "numbers": [], "laterality": [], "voices": ["Flo", "Grandma"], "max_jaccard": 0.278}
+{"id": "U-005", "domain": "drug", "text": "スマトリプタンの点鼻薬は、1日2回までにしてください。", "terms": [], "drugs": ["スマトリプタン"], "numbers": ["1日", "2回"], "laterality": [], "voices": ["Rocko", "Grandpa"], "max_jaccard": 0.233}
+{"id": "U-006", "domain": "drug", "text": "バルプロ酸を200ミリグラム、朝と夕方に続けます。", "terms": [], "drugs": ["バルプロ酸"], "numbers": ["200ミリグラム"], "laterality": [], "voices": ["Sandy", "Kyoko"], "max_jaccard": 0.119}
+{"id": "U-007", "domain": "drug", "text": "レベチラセタムを飲み始めてから、いらいらしやすくなりました。", "terms": [], "drugs": ["レベチラセタム"], "numbers": [], "laterality": [], "voices": ["Shelley", "Eddy"], "max_jaccard": 0.143}
+{"id": "U-008", "domain": "drug", "text": "ドネペジルで吐き気が出たので、5ミリグラムから3ミリグラムに戻します。", "terms": ["吐き気"], "drugs": ["ドネペジル"], "numbers": ["5ミリグラム", "3ミリグラム"], "laterality": [], "voices": ["Grandma", "Reed"], "max_jaccard": 0.229}
+{"id": "U-009", "domain": "drug", "text": "プレドニゾロンは自分の判断で急にやめないでください。", "terms": [], "drugs": ["プレドニゾロン"], "numbers": [], "laterality": [], "voices": ["Grandpa", "Flo"], "max_jaccard": 0.172}
+{"id": "U-010", "domain": "drug", "text": "クロピドグレルとアスピリンを両方飲んでいます。", "terms": [], "drugs": ["クロピドグレル", "アスピリン"], "numbers": [], "laterality": ["両"], "voices": ["Kyoko", "Rocko"], "max_jaccard": 0.5}
+{"id": "U-011", "domain": "drug", "text": "エンレストを半錠に減らして、血圧を見ましょう。", "terms": [], "drugs": ["エンレスト"], "numbers": ["半錠"], "laterality": [], "voices": ["Eddy", "Sandy"], "max_jaccard": 0.091}
+{"id": "U-012", "domain": "drug", "text": "リメゲパントは発作のときに1錠飲みます。", "terms": [], "drugs": ["リメゲパント"], "numbers": ["1錠"], "laterality": [], "voices": ["Reed", "Shelley"], "max_jaccard": 0.132}
+{"id": "U-013", "domain": "drug", "text": "プロプラノロールは喘息のある方には使えません。", "terms": ["喘息"], "drugs": ["プロプラノロール"], "numbers": [], "laterality": [], "voices": ["Flo", "Grandma"], "max_jaccard": 0.189}
+{"id": "U-014", "domain": "drug", "text": "眠前のゾルピデムを、レンボレキサントに切り替えます。", "terms": [], "drugs": ["ゾルピデム", "レンボレキサント"], "numbers": [], "laterality": [], "voices": ["Rocko", "Grandpa"], "max_jaccard": 0.1}
+{"id": "U-015", "domain": "number", "text": "血圧は上が148、下が92でした。", "terms": ["血圧"], "drugs": [], "numbers": ["148", "92"], "laterality": [], "voices": ["Sandy", "Kyoko"], "max_jaccard": 0.053}
+{"id": "U-016", "domain": "number", "text": "体重が3か月で6キロ減りました。", "terms": ["体重"], "drugs": [], "numbers": ["3か月"], "laterality": [], "voices": ["Shelley", "Eddy"], "max_jaccard": 0.12}
+{"id": "U-017", "domain": "number", "text": "ヘモグロビンエーワンシーは7.8パーセントです。", "terms": [], "drugs": [], "numbers": ["7.8%"], "laterality": [], "voices": ["Grandma", "Reed"], "max_jaccard": 0.154}
+{"id": "U-018", "domain": "number", "text": "頭痛は月に12日、そのうち薬を飲んだのは8日です。", "terms": ["頭痛"], "drugs": [], "numbers": ["12日", "8日"], "laterality": [], "voices": ["Grandpa", "Flo"], "max_jaccard": 0.107}
+{"id": "U-019", "domain": "number", "text": "熱は38度5分まで上がりました。", "terms": [], "drugs": [], "numbers": ["38度", "5分"], "laterality": [], "voices": ["Kyoko", "Rocko"], "max_jaccard": 0.105}
+{"id": "U-020", "domain": "number", "text": "次の予約は4週間後の午前10時半です。", "terms": [], "drugs": [], "numbers": ["4週間"], "laterality": [], "voices": ["Eddy", "Sandy"], "max_jaccard": 0.069}
+{"id": "U-021", "domain": "number", "text": "発作は40秒くらい続いて、1時間で3回ありました。", "terms": ["発作"], "drugs": [], "numbers": ["40秒", "1時間", "3回"], "laterality": [], "voices": ["Reed", "Shelley"], "max_jaccard": 0.161}
+{"id": "U-022", "domain": "number", "text": "クレアチニンは1.4で、前回より少し高いです。", "terms": ["クレアチニン"], "drugs": [], "numbers": ["1.4"], "laterality": [], "voices": ["Flo", "Grandma"], "max_jaccard": 0.192}
+{"id": "U-023", "domain": "side", "text": "右の耳だけ聞こえにくくて、耳鳴りもします。", "terms": ["耳鳴り"], "drugs": [], "numbers": [], "laterality": ["右"], "voices": ["Rocko", "Grandpa"], "max_jaccard": 0.103}
+{"id": "U-024", "domain": "side", "text": "左の頬がぴりぴり痛んで、歯磨きがつらいです。", "terms": [], "drugs": [], "numbers": [], "laterality": ["左"], "voices": ["Sandy", "Kyoko"], "max_jaccard": 0.138}
+{"id": "U-025", "domain": "side", "text": "右手は動きますが、左手に力が入りません。", "terms": [], "drugs": [], "numbers": [], "laterality": ["右", "左"], "voices": ["Shelley", "Eddy"], "max_jaccard": 0.24}
+{"id": "U-026", "domain": "side", "text": "左右の目を交互に閉じて、見え方を比べてください。", "terms": [], "drugs": [], "numbers": [], "laterality": ["左右"], "voices": ["Grandma", "Reed"], "max_jaccard": 0.167}
+{"id": "U-027", "domain": "side", "text": "右の内頸動脈に狭窄が見つかりました。", "terms": ["内頸動脈", "狭窄"], "drugs": [], "numbers": [], "laterality": ["右"], "voices": ["Grandpa", "Flo"], "max_jaccard": 0.333}
+{"id": "U-028", "domain": "side", "text": "左の海馬が、右よりもやや小さく見えます。", "terms": ["海馬"], "drugs": [], "numbers": [], "laterality": ["左", "右"], "voices": ["Kyoko", "Rocko"], "max_jaccard": 0.091}
+{"id": "U-029", "domain": "side", "text": "両足がむくんで、靴が入らなくなりました。", "terms": [], "drugs": [], "numbers": [], "laterality": ["両"], "voices": ["Eddy", "Sandy"], "max_jaccard": 0.222}
+{"id": "U-030", "domain": "side", "text": "右膝の手術をしたのは、左膝の翌年です。", "terms": [], "drugs": [], "numbers": [], "laterality": ["右", "左"], "voices": ["Reed", "Shelley"], "max_jaccard": 0.033}
+{"id": "U-031", "domain": "negation", "text": "胸の痛みはありませんが、息切れがあります。", "terms": ["息切れ"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Flo", "Grandma"], "max_jaccard": 0.222}
+{"id": "U-032", "domain": "negation", "text": "糖尿病と言われたことはないです。", "terms": ["糖尿病"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Rocko", "Grandpa"], "max_jaccard": 0.176}
+{"id": "U-033", "domain": "negation", "text": "麻痺はなく、言葉も普通に出ています。", "terms": ["麻痺"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Sandy", "Kyoko"], "max_jaccard": 0.138}
+{"id": "U-034", "domain": "negation", "text": "造影剤でアレルギーが出たことはありますか。", "terms": ["造影剤", "アレルギー"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Shelley", "Eddy"], "max_jaccard": 0.273}
+{"id": "U-035", "domain": "negation", "text": "昨日は薬を飲みませんでした。", "terms": [], "drugs": [], "numbers": [], "laterality": [], "voices": ["Grandma", "Reed"], "max_jaccard": 0.25}
+{"id": "U-036", "domain": "negation", "text": "熱はないけれど、首の後ろが硬い感じがします。", "terms": [], "drugs": [], "numbers": [], "laterality": [], "voices": ["Grandpa", "Flo"], "max_jaccard": 0.114}
+{"id": "U-037", "domain": "negation", "text": "妊娠の可能性はありません。", "terms": ["妊娠"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Kyoko", "Rocko"], "max_jaccard": 0.333}
+{"id": "U-038", "domain": "negation", "text": "めまいは治まったので、点滴は必要ないと思います。", "terms": ["めまい", "点滴"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Eddy", "Sandy"], "max_jaccard": 0.085}
+{"id": "U-039", "domain": "term", "text": "三叉神経痛の可能性があるので、画像を撮りましょう。", "terms": ["三叉神経痛"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Reed", "Shelley"], "max_jaccard": 0.133}
+{"id": "U-040", "domain": "term", "text": "髄液の検査で、オリゴクローナルバンドが陽性でした。", "terms": ["髄液", "オリゴクローナルバンド"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Flo", "Grandma"], "max_jaccard": 0.094}
+{"id": "U-041", "domain": "term", "text": "心房細動が見つかったので、脳梗塞の予防が必要です。", "terms": ["心房細動", "脳梗塞"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Rocko", "Grandpa"], "max_jaccard": 0.125}
+{"id": "U-042", "domain": "term", "text": "閃輝暗点のあとに、頭がガンガン痛くなります。", "terms": ["閃輝暗点"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Sandy", "Kyoko"], "max_jaccard": 0.194}
+{"id": "U-043", "domain": "term", "text": "正常圧水頭症では、歩き方が小刻みになることがあります。", "terms": ["正常圧水頭症"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Shelley", "Eddy"], "max_jaccard": 0.175}
+{"id": "U-044", "domain": "term", "text": "帯状疱疹のあとの神経痛が、まだ残っています。", "terms": ["帯状疱疹", "神経痛"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Grandma", "Reed"], "max_jaccard": 0.12}
+{"id": "U-045", "domain": "term", "text": "睡眠時無呼吸の検査を、自宅で受けてもらいます。", "terms": ["睡眠時無呼吸"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Grandpa", "Flo"], "max_jaccard": 0.097}
+{"id": "U-046", "domain": "term", "text": "頸椎症による、しびれかもしれません。", "terms": ["頸椎症", "しびれ"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Kyoko", "Rocko"], "max_jaccard": 0.192}
+{"id": "U-047", "domain": "term", "text": "誤嚥性肺炎を防ぐために、食事のとろみを調整します。", "terms": ["誤嚥性肺炎"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Eddy", "Sandy"], "max_jaccard": 0.147}
+{"id": "U-048", "domain": "term", "text": "もの忘れ外来の紹介状を、かかりつけ医に書いてもらいました。", "terms": ["もの忘れ外来", "紹介状"], "drugs": [], "numbers": [], "laterality": [], "voices": ["Reed", "Shelley"], "max_jaccard": 0.143}

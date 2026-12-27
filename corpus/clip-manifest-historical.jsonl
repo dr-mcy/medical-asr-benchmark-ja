@@ -1,0 +1,360 @@
+{"set": "A", "id": "HA-001", "sha256": "3f69595e394df2ac4c4fc8d3150d224f7b7cf707edd345729ba6ad33ff2ce59d", "sec": 5.208, "voice": "Kyoko"}
+{"set": "A", "id": "HA-002", "sha256": "c9590ae8d978723222df913787766653714a40a082ec7992f0c37a764a9c3f06", "sec": 7.214, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "HA-003", "sha256": "b1aed49af0f0c753ceae5432701bf83fef2694fb94acd02edbdb98b2117a30c6", "sec": 6.224, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "HA-004", "sha256": "f33d460374d975bb4c498ff923fee285db9b95d2cf29ecaeb407874c79d61db1", "sec": 7.109, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "HA-005", "sha256": "c3c79058f57c2f24fa5e1894e5f927277995d8941b1716c5ea1d37012194cac8", "sec": 7.488, "voice": "Kyoko"}
+{"set": "A", "id": "HA-006", "sha256": "251b3baa3b97541bb5b9e1ea1c4034484c2f80c8cc408a8ccd0318381f14fcb1", "sec": 6.254, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "HA-007", "sha256": "8e0156fd1717b23ba2e19460a17bfdaff01cd1ddd70805b875cbd34c007f27f9", "sec": 6.797, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "HA-008", "sha256": "c0774fbe2af2da193c0207b945eb73cb9d742b704369f9fb10a7b41146bd0adb", "sec": 5.537, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "HA-009", "sha256": "defbb4e825a3af451214e6fc4d31fa5cd0ec1354ffd27221ab1c91f11c541f2a", "sec": 7.443, "voice": "Kyoko"}
+{"set": "A", "id": "HA-010", "sha256": "cec037bf5f93c9b0df10032ab95d21aa1f54432223a72719b74b14398629ff59", "sec": 8.034, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "HA-011", "sha256": "8548389f248f374adb3efa79c0227267c49212146992a660cfe2ee4cce635d34", "sec": 4.543, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "HA-012", "sha256": "0024bbc044dcec24077c34c1fea28f48251a4db68e994a668c01dc3297127b22", "sec": 6.207, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "HA-013", "sha256": "3034331e16e186824170218d80a26054379c76245b57f57f9dccbe3c4a471a90", "sec": 5.303, "voice": "Kyoko"}
+{"set": "A", "id": "HA-014", "sha256": "c3774dd50694e0879ca2155fb7561c61f0e91b014ea82d61e498ac96efd514d2", "sec": 5.19, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "HA-015", "sha256": "3e5417a47e63f3d87663a9c0221a97103f8de021405df9215b74d79011a0821a", "sec": 7.583, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "HA-016", "sha256": "ed4f9cf68334e2612d78ae9005f8df5c3f9c23fe4ab377e1ebc55e2422df9419", "sec": 7.156, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "HA-017", "sha256": "0ccfa3caa9b98004c38458c77f98ccfbee8d7cac93d471bdbd89e1fbf4ca84cd", "sec": 5.34, "voice": "Kyoko"}
+{"set": "A", "id": "HA-018", "sha256": "e60a6ae7e53e5ee50e9a1f214ec2d3fd25d9fb0b6a46a7b956d5bb12d0cd97c9", "sec": 5.04, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "HA-019", "sha256": "289d8c927c8c180d90f2d9a07c8f2c2e7a9fa113a287ecd516bb761be10ad240", "sec": 7.052, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "HA-020", "sha256": "5a616a31b0b7782ebdac74f5857a5093176a50a2fb2e20f5202ecc6c301d2913", "sec": 6.091, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "HA-021", "sha256": "e7d0a26d1a4b61754f4fbd79db897689b3037d0b494b8e9adc915b96bb77da85", "sec": 4.796, "voice": "Kyoko"}
+{"set": "A", "id": "HA-022", "sha256": "7034112d51bc452702c800b87116c02f89cd39439d07ddf020b35cb299459085", "sec": 5.815, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "HA-023", "sha256": "f2105fce33f8ef320432fb16a7286ef925928d79f9bc74f805d928729836d96f", "sec": 5.479, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "HA-024", "sha256": "eba21b438fc83f1901f709cfa5b4ee6807dbe87e4492cb5a1b18004d68397c85", "sec": 4.103, "voice": "Rocko (日本語（日本）)"}
+{"set": "A", "id": "HA-025", "sha256": "05aa7b1c7627a07e1bc067f4eabc04d66a7d8da3c94e8d1d87acadd1fc5c6eec", "sec": 3.652, "voice": "Sandy (日本語（日本）)"}
+{"set": "A", "id": "HA-026", "sha256": "7f369dcd30ec9f07db1d484455155feec606399620d9146952d80b1fdd23784b", "sec": 3.583, "voice": "Shelley (日本語（日本）)"}
+{"set": "A", "id": "HA-027", "sha256": "1289ba71d22b643304043a797ff8d5747a07a52bee929d6e7502ae7c74e6af30", "sec": 3.872, "voice": "Grandma (日本語（日本）)"}
+{"set": "A", "id": "HA-028", "sha256": "8e3a14b1dc3849635f769b6eb1b1aec45fc10f8e9d22483f203e0c5385113988", "sec": 4.131, "voice": "Grandpa (日本語（日本）)"}
+{"set": "A", "id": "HA-029", "sha256": "aee1c18250e0bd6eea92b3a2f90b0852ac460ebb50fd3cccd066d3c19033fdc7", "sec": 4.01, "voice": "Rocko (日本語（日本）)"}
+{"set": "A", "id": "HA-030", "sha256": "e8bb1e809c4745aa3a049918542aae707bd96f824b5cceaf953b98f7602a00a4", "sec": 4.335, "voice": "Sandy (日本語（日本）)"}
+{"set": "A", "id": "HA-031", "sha256": "536da1ce706a18272e01fbc2a98931bf5f81aebf3559e350820341ffcff7fd92", "sec": 2.554, "voice": "Shelley (日本語（日本）)"}
+{"set": "A", "id": "HA-032", "sha256": "48434ecba0971898dda37b3391ab4306b5f446672a5d8107f2ec5ebc8635a253", "sec": 3.335, "voice": "Grandma (日本語（日本）)"}
+{"set": "A", "id": "DM-001", "sha256": "c10540595d159d84d229e04453b7c16fd885ac99d757b63768adac6656ea153b", "sec": 5.577, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "DM-002", "sha256": "6302e0cfa1b66f99c600e7b5f4accbfef09edea753c12fa0847f75db0296711d", "sec": 6.435, "voice": "Kyoko"}
+{"set": "A", "id": "DM-003", "sha256": "c400d5d5f2b1b24615ccec612842d0bf0d2c6e4a55adb49176db2e26bdb8b03a", "sec": 4.843, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "DM-004", "sha256": "06a95d19a8fe6612fec2d13298beb414b0e9acf3b33c9b7b186ff61821aad71a", "sec": 4.427, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "DM-005", "sha256": "28fdbba2536d246519ae18b391fcd813f81fd9667d84d54df98bcf0dac079720", "sec": 6.057, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "DM-006", "sha256": "d2eb7f7e06e4e0059fd1539412a04f4eb1cbc4c46851d2d1acbb77a5312d7b1d", "sec": 5.646, "voice": "Kyoko"}
+{"set": "A", "id": "DM-007", "sha256": "3d82cb7ea011f6ce2541c1a4692272bef6b600700285b934d18bdc1e7d174cc2", "sec": 6.011, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "DM-008", "sha256": "20c5eedb774434abb1e893f3602fc1f40ae76b6d829022fa5b1855087db57952", "sec": 8.45, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "DM-009", "sha256": "fbb9c73f5865757372e0b26829353e209d69d2a862828f49d2ed35ef01dd12a6", "sec": 5.877, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "DM-010", "sha256": "2d1a8268cd431e2e485b2c9479b981eeaa5b524f5c8d890ca9afaf5beb183f2b", "sec": 5.61, "voice": "Kyoko"}
+{"set": "A", "id": "DM-011", "sha256": "63c9a3b9f422463ea0589fb01ead1fe5c2f3cc21855329d3832fa3dc52031130", "sec": 6.3, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "DM-012", "sha256": "5e3570190d30eae8bf4e468d9345a9b1728a978d88eaf72bbd4b1fdaf02d61a8", "sec": 5.438, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "DM-013", "sha256": "99276124296df3a954638e244b82d7246fc175aa3ddefcaffb851b9b289a1ae0", "sec": 6.941, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "DM-014", "sha256": "007ae3c57e082d703f90739b0e85b498c9da737a38ab7348c3f2e84d8de70771", "sec": 4.314, "voice": "Kyoko"}
+{"set": "A", "id": "DM-015", "sha256": "f58cfb7e12b07df1e2c6f1c9225a2d3b5766eb42f7a85f9806a1e66e11ef2723", "sec": 4.351, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "DM-016", "sha256": "ab87dc3c138c09ba7baac95d23f1c8abbb496adf2a33e8e25561e598c11e3f23", "sec": 4.346, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "DM-017", "sha256": "bd1b3ed0dee32cc180c2f0e5761615efd59227a17d613fcd7374f771126edbdc", "sec": 3.386, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "DM-018", "sha256": "ebbc4adc04a43020bb2c3051cf88b926cb414a5c4a606a169926cb5d24b84460", "sec": 4.832, "voice": "Kyoko"}
+{"set": "A", "id": "DM-019", "sha256": "ec368f093c5667a488f8c13ecd81572be89ae70377cf793eee64363046cb878a", "sec": 6.439, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "DM-020", "sha256": "2ddcef7e4dbdfb3aec4c5b0e3a9275a6c460d830972a5bb88d5482bdc88f9c5e", "sec": 4.393, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "DM-021", "sha256": "e80141f99295f657991ae0fdbc41b32994fc2b7c6d2b8db2cebe8d01a9612fbd", "sec": 3.918, "voice": "Grandpa (日本語（日本）)"}
+{"set": "A", "id": "DM-022", "sha256": "9b53392e767e9864cea1051457c28adcf4ca440af90e7ceb75d828837bb8199f", "sec": 4.369, "voice": "Rocko (日本語（日本）)"}
+{"set": "A", "id": "DM-023", "sha256": "59f099908a8c8fe34382bf64717b51dbb28b3fe717fbe185317c7962c76198b9", "sec": 4.115, "voice": "Sandy (日本語（日本）)"}
+{"set": "A", "id": "DM-024", "sha256": "475b1d604fa06c94e320beb59164b38649033f7efa945dec8e04736be1d28043", "sec": 4.635, "voice": "Shelley (日本語（日本）)"}
+{"set": "A", "id": "DM-025", "sha256": "72d05f24ca794b48ce743405d084c9940df36b9e21b09a0f4b7f20a06696d396", "sec": 4.709, "voice": "Grandma (日本語（日本）)"}
+{"set": "A", "id": "DM-026", "sha256": "2d08739cd9830b5e2780b8f31afbaaedc82bd1fab19b8c830b7174df559e78a9", "sec": 2.45, "voice": "Grandpa (日本語（日本）)"}
+{"set": "A", "id": "NS-001", "sha256": "ec11356ffaaf985944e878c8caf01526bde61b309708492f4f152ad5ea80a374", "sec": 4.779, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "NS-002", "sha256": "38b16ec3bf82f353628a38d8a6e14274e61eee2305fa8504c021ca73aea054d1", "sec": 5.715, "voice": "Kyoko"}
+{"set": "A", "id": "NS-003", "sha256": "22d635bee543b7a857093f26bbb8eaa6feed5ce9d1351f537bc3f763ec639a08", "sec": 6.346, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "NS-004", "sha256": "68abc1f9c6fa1900fdbf0e83d0d093f8c983427cca8420d60ef876df9facdb67", "sec": 5.351, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "NS-005", "sha256": "876d9b4690505c7117e360bef3013422dc965a96ea2ee8002b8179a094ec5520", "sec": 5.734, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "NS-006", "sha256": "30aeb702bba226c977d42001c93a3895e53f20f9f10dad1d3ba0284614a51974", "sec": 6.115, "voice": "Kyoko"}
+{"set": "A", "id": "NS-007", "sha256": "8d45bed3eae9dc9f9256aa9e1310b5b3ca4836f065ba3b84220959695cc698e1", "sec": 4.774, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "NS-008", "sha256": "c417e68cb9b65f031c7b6f9f0d95f9d18a014eb43ac1b195e50a5155e7714417", "sec": 5.155, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "NS-009", "sha256": "c46265f6d18dc5ecda8deb8178b006cb223d2951a93a4bdf0f069a2592f1d6b9", "sec": 7.48, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "NS-010", "sha256": "4d0ed1dd53f88ea65646ff2a66673e4e0bf4d72dfe9503bfda42ec0fa87fe1e3", "sec": 5.725, "voice": "Kyoko"}
+{"set": "A", "id": "NS-011", "sha256": "3c4c2e73f131af4af9870ef710370a3a40941893fc10f6853a85777598261238", "sec": 4.358, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "NS-012", "sha256": "421e3ab6be895245b8559338a586e6cc04c5db8a492a3725463abe53efe3885a", "sec": 4.462, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "NS-013", "sha256": "6badc0cb8b06dd4c9c83693694f42596f8b85cd8109a3afffc9f1118e243d938", "sec": 5.34, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "NS-014", "sha256": "836a655d8a23065fa70d9bbdf878cb07eb7724b4c7961a51cfa966df9078c963", "sec": 5.022, "voice": "Kyoko"}
+{"set": "A", "id": "NS-015", "sha256": "994af370471eeb6db7acf0dbfe2703d71ffe30f6b7dd279193724abffed0ae30", "sec": 4.427, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "NS-016", "sha256": "58987b3fc0dd66bd4f37a02f0bf1dca3e4516b7b25c389ae1f270a256867c9c5", "sec": 5.287, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "NS-017", "sha256": "6a8fc6e9613176eeecc8cd3dcfb17ade7b6ade5fd391d1281d24129a2940923a", "sec": 4.358, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "NS-018", "sha256": "c1de0b74ad13dd8d7ff31780682b95a9bee25dbf988811a0aa321e68f8067bde", "sec": 5.121, "voice": "Kyoko"}
+{"set": "A", "id": "ST-001", "sha256": "37f84c0c771bf09aad80062d374556158257cdf9c3e78f968bcbddb318001e78", "sec": 7.59, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "ST-002", "sha256": "8b6ceeeefec190d5752f67ccb70a4a8ae02d5caf9b41b2c15a1ad8135ee3b69b", "sec": 6.971, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "ST-003", "sha256": "539259dbccb68bde799150eeefcd2cce6840460a4d14ffb43f124f088cd6176e", "sec": 7.549, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "ST-004", "sha256": "52e77f17afebbbe9035a4ec24b76f8c99ac3598a88e44c34c4690bb3c55a6ad1", "sec": 5.638, "voice": "Kyoko"}
+{"set": "A", "id": "ST-005", "sha256": "1eb2dda05564a4482c8d86832bbe8cc491522eff29c20abb349a3200cb7dc02d", "sec": 5.294, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "ST-006", "sha256": "0c703209b383b9b8bd3f1fce722d78c746402985af3657a51eb0bf64f0dbd785", "sec": 4.693, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "ST-007", "sha256": "693956510778c37cd4282f3ae4034ff937359bf3628fdadb29f9d5753767e5e7", "sec": 6.624, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "ST-008", "sha256": "90405c5b3371adda38b40daa3e7607a35fd32468cb209236244cf9897ad58f95", "sec": 4.18, "voice": "Kyoko"}
+{"set": "A", "id": "ST-009", "sha256": "37ef24fe06ab0b7de8833a56e98bdee2692576b72a6432817fb5e9e01c75eb9a", "sec": 5.097, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "ST-010", "sha256": "3b934e2fc2cfb8f381ff010ff3f81cd9ebc5bf91199c86b16a8d85f7865e1b2a", "sec": 7.56, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "ST-011", "sha256": "78f5436b601750c1292099ff0e22f66527365ac9dfde9b20ba1e8a7e63325f95", "sec": 6.161, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "ST-012", "sha256": "c8c365f9de774201a22da1828c0fdad373012fe5fd2444a5b970e9cbaff80d57", "sec": 5.492, "voice": "Kyoko"}
+{"set": "A", "id": "ST-013", "sha256": "49642346988ebe4f3290ed11a5d9cf9dbf4d913db61d78dcb09a3248de467796", "sec": 5.843, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "ST-014", "sha256": "5bab54aff0d5111cb359d55218b0a7fd62e8a2179587d9b46a1a0d069d24cca3", "sec": 5.514, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "ST-015", "sha256": "973a4491f9ec40ba53d1bab99b0ec980dd712d98807a977ce0b241f37282fa6e", "sec": 8.12, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "ST-016", "sha256": "abd5e6d4aa55c569e69b50342e26ef7cd69bf7fc46750d6366476f4533443b32", "sec": 3.617, "voice": "Kyoko"}
+{"set": "A", "id": "ST-017", "sha256": "623248a00e0e9facda88d5696b2ae5ac7576ed201ae4dfed82c7081de1a489f5", "sec": 5.294, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "ST-018", "sha256": "822d661140ceb371e02f8385406ddb47ea21de03270b665c25b6c6d9f069b8e1", "sec": 4.207, "voice": "Rocko (日本語（日本）)"}
+{"set": "A", "id": "ST-019", "sha256": "4ec9215e4e60f8146c0b31ee0c71aad088d6e88958ce5cb8a6cca94f170cde2b", "sec": 3.185, "voice": "Sandy (日本語（日本）)"}
+{"set": "A", "id": "ST-020", "sha256": "7ad1f4631b5c03d8d9380a8fbc033f02d484fb59e2190bbdcb91838423120e99", "sec": 3.363, "voice": "Shelley (日本語（日本）)"}
+{"set": "A", "id": "ST-021", "sha256": "fdbbc1d42aa7d6bf2dbfd43aef4d831ef14b4f629e104ec575bd29aab59a968f", "sec": 4.848, "voice": "Grandma (日本語（日本）)"}
+{"set": "A", "id": "ST-022", "sha256": "b974f1ff6fa613fbf23d8c540ba8ee0648a2561e6f175e5de26abe371cb8c9b5", "sec": 4.096, "voice": "Grandpa (日本語（日本）)"}
+{"set": "A", "id": "ST-023", "sha256": "4f70ea9620855dba2ee8006e42acb3bfe5a81e17367e9ae088e711df6df63620", "sec": 2.635, "voice": "Rocko (日本語（日本）)"}
+{"set": "A", "id": "EP-001", "sha256": "e0c18ccab2c5f411e4aa273eef4199772f4969ce92cdca848e76e04dc2e1f6de", "sec": 6.155, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "EP-002", "sha256": "00ffeb1be9467c396b1e75fb2a75f2874e5255f659f98d485767669959723ffe", "sec": 5.849, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "EP-003", "sha256": "cb993c1d3bc4a8e0de9739a926eba3e4c2a615e3aa8a844bfdf9ee7e555c5849", "sec": 4.03, "voice": "Kyoko"}
+{"set": "A", "id": "EP-004", "sha256": "b3c2ab91996a3a864b46404aa819fc53250fd605a7dba65fa8ae5834aa772252", "sec": 4.959, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "EP-005", "sha256": "d38c2a9458377e4d474d561945ff6f471cf9206584a7e890e1eff983f96c1c4a", "sec": 5.098, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "EP-006", "sha256": "26cc8eab96929a04c7d594015478664042d03e1d70f0980b3c3bffe96c77c04e", "sec": 5.826, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "EP-007", "sha256": "f091f78e71a3c6225f93b1b4adf81044cb1ba7f636decfba4544e746707a8e88", "sec": 4.984, "voice": "Kyoko"}
+{"set": "A", "id": "EP-008", "sha256": "59ae2313691ee44905936f660f1fba69bb604fc68e5fa67b06e2c97054b26274", "sec": 5.068, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "EP-009", "sha256": "8ebb3dd1431ff879400b5616c9e8baf0408f353f46393c80ca8078d69fb658e3", "sec": 5.167, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "EP-010", "sha256": "fe458d41675698e9e8a8f929ef09b4959d236307c7fe6471a3afdb7daecb44e4", "sec": 6.49, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "EP-011", "sha256": "f2eaab61cf8109b13880ee9f6d210e954bb8719a637ca4c5be64bd2a3d887d99", "sec": 5.464, "voice": "Kyoko"}
+{"set": "A", "id": "EP-012", "sha256": "4a36707dae0fa0559f14cf997ffd3a900332e9b5b7660088da0f97602521b3ea", "sec": 4.439, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "EP-013", "sha256": "2787890223bf14c091d57c1d9261e8d71d0332efaecbcbaf87c50946327a1e60", "sec": 5.63, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "EP-014", "sha256": "f28ae7c0486f2ee355bce44838b944b5ffd4d9260ef2c4cb9c4afca88f1caab4", "sec": 3.918, "voice": "Sandy (日本語（日本）)"}
+{"set": "A", "id": "EP-015", "sha256": "833cf0342e40cec7f8f615b22a62963a8d61f33a54e4b0d86abac9cdf16c1637", "sec": 3.537, "voice": "Shelley (日本語（日本）)"}
+{"set": "A", "id": "EP-016", "sha256": "3a2d41fb552a74d770f62214fbb42c1e96b3e97c5f8ba5ceff81c78a7846ed7c", "sec": 3.275, "voice": "Grandma (日本語（日本）)"}
+{"set": "A", "id": "NL-001", "sha256": "6cbcc3e9f92346e26278895662ee5b507437548f731df74185e1fca8cf8d5779", "sec": 3.49, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "NL-002", "sha256": "a33f32737eb7d83ca9c395b37d36690defe5dca8b3cc41739797d089a5e726d8", "sec": 3.424, "voice": "Kyoko"}
+{"set": "A", "id": "NL-003", "sha256": "5b7cd87807d367f401f97d8d0349fa88afe1fb7dff8287e2f47f4feb18ba62f5", "sec": 2.339, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "NL-004", "sha256": "be8bf5e6eea3ea36f6c8edb2b4817189cd42c95d7eaa31875e432c33bc624042", "sec": 4.293, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "NL-005", "sha256": "44569282e83eb38ffb0b7d8e9cd0e327d153c9f0228f0d715a64f0f5ba2f4c30", "sec": 3.726, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "NL-006", "sha256": "3e28b2eb9c002b5e9f22d437ded01bfbfc129748a85074d0c92b7ed485710c36", "sec": 4.411, "voice": "Kyoko"}
+{"set": "A", "id": "NL-007", "sha256": "13855f050955c7aa8ca8928252252ec28c541b01729207820a4b22d5b3e2ebf6", "sec": 3.34, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "NL-008", "sha256": "da3108da835ca5175ffc53b14498bac73f55159924b2b0cb28f88e6e45fb7b47", "sec": 3.456, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "NL-009", "sha256": "5d5340ceb278ea9e237fa29d4ec38f9f09b750f2e63fe669db0bc8cde8250604", "sec": 3.779, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "NL-010", "sha256": "829d52a301cd337ebef7ca366bbb149a775d5b9917dd7c766fc6a78b6a90db7c", "sec": 4.186, "voice": "Kyoko"}
+{"set": "A", "id": "NL-011", "sha256": "c0a81c85535e96f2fa2919ea0fbd354b6d7eee8ff5951f058f5cb982ae904519", "sec": 3.56, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "NL-012", "sha256": "fca1c19fc28e5024896a5aca00f58e66cb9854c5c2d4e75e81727d61e3ccb7d3", "sec": 6.594, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "NL-013", "sha256": "ccb8b21dcb9670f61e8c4b61e6cd32747bcc82cbad77c46062ce07f57c83777f", "sec": 5.086, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "NL-014", "sha256": "efdec7a9cd1a4f2874135b783612ed169e43275add2c7048a38784ac577107a0", "sec": 5.463, "voice": "Kyoko"}
+{"set": "A", "id": "NL-015", "sha256": "7dbdf4ebc523b3e3fca82ab119b36f6dca36721603f6e4ad3c6db36a421613e8", "sec": 4.658, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "NL-016", "sha256": "83159fe5a75b91a92a8a70a88484b05cdc918b9b5a8739cdcca2be643d390d7c", "sec": 5.455, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "NL-017", "sha256": "b5df23890ce731971b299d91fffff7abda84b9dd9900b1052ec14bf32ff5a405", "sec": 4.929, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "NL-018", "sha256": "f0d6b1508d2f8a6ef13ab7e0ce2c6189cc8729d3fa46eed06bd43132662709d3", "sec": 3.885, "voice": "Kyoko"}
+{"set": "A", "id": "NL-019", "sha256": "0f2c4f8b54bee68659464e1ccaa996729d3eaabe340c6f4e4af3ff2012b9f245", "sec": 3.132, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "NL-020", "sha256": "0ca31556b800f460ba8a642b568c2b1ac36751e9700b85803a882eb968d8756f", "sec": 2.045, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "NL-021", "sha256": "45d1ba0a86a36dc3e6fc0b196d7654668436917d70609f0d3e8336904ec46592", "sec": 4.577, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "NL-022", "sha256": "e283274d831627dfbbfc2fbfaec75473ff912cf99cc6779f5d70b0db3fa69451", "sec": 4.046, "voice": "Grandpa (日本語（日本）)"}
+{"set": "A", "id": "NL-023", "sha256": "73297350d1e6e38d6b9943eaec418ae9fd3e546a6dccb0f7afd3a3ce5a941e45", "sec": 2.519, "voice": "Rocko (日本語（日本）)"}
+{"set": "A", "id": "NL-024", "sha256": "24ae5ea5ebef6e00e64d3235b0f671a12474b244d46a5f0a3f87003527ac3355", "sec": 2.172, "voice": "Sandy (日本語（日本）)"}
+{"set": "A", "id": "NL-025", "sha256": "e4d15d48e05fc573fd401d19b7c5e17185d4cf0ec76007755eed2b36e79f56cb", "sec": 4.126, "voice": "Shelley (日本語（日本）)"}
+{"set": "A", "id": "CT-001", "sha256": "a376b1018b0c32ec7a0dbb96aac23457dbe486f77dfc32c58a1ed1ec53fc9bee", "sec": 1.145, "voice": "Kyoko"}
+{"set": "A", "id": "CT-002", "sha256": "0ae84ad236013f9e015b8e7e21813a8727fb3b3df2903f378800da6652abd19e", "sec": 1.744, "voice": "Eddy (日本語（日本）)"}
+{"set": "A", "id": "CT-003", "sha256": "5818e00573a5ed89a631300650f9348e13b79c703b209c309a2d90a1ea2e1d8b", "sec": 1.964, "voice": "Reed (日本語（日本）)"}
+{"set": "A", "id": "CT-004", "sha256": "967fa954a75ff4a8c0dc7a48304a0982470a73418e63ccced2975629f05e58fc", "sec": 2.057, "voice": "Flo (日本語（日本）)"}
+{"set": "A", "id": "CT-005", "sha256": "d0a5661dc977db74e6aff7794c349e83a1e616e1349dfcb2f47540119efa00eb", "sec": 1.957, "voice": "Grandma (日本語（日本）)"}
+{"set": "A", "id": "CT-006", "sha256": "fd8eb738b8e029e0278eac964e18cc0c0be62fce7a56d9fb5131419bc8be69e5", "sec": 2.316, "voice": "Grandpa (日本語（日本）)"}
+{"set": "A", "id": "CT-007", "sha256": "2dc8bbba48c80bfa7d8f4ed09ab7e06ff46b262696a12966eb7051731534feb0", "sec": 1.814, "voice": "Rocko (日本語（日本）)"}
+{"set": "A", "id": "CT-008", "sha256": "b4fcdd74b77a3d2b48b08bfc97e1a0d80350a48257e5eca2aa4997a3a2edc0c0", "sec": 2.057, "voice": "Sandy (日本語（日本）)"}
+{"set": "A", "id": "CT-009", "sha256": "dd3243bb50fe499b220f1eaeb55208688d206a31f71ab2deb50e6fb9091932e6", "sec": 2.188, "voice": "Shelley (日本語（日本）)"}
+{"set": "A", "id": "CT-010", "sha256": "3e5f4679412699d77d54918ae6f554bfcf30166a0276e8799b1e9095c86abf7f", "sec": 2.454, "voice": "Grandma (日本語（日本）)"}
+{"set": "A", "id": "CT-011", "sha256": "cf541627b80b7b2969c4076d82a71a37bfac7dcdb48b8f81fac276d313d5e5a7", "sec": 3.715, "voice": "Kyoko"}
+{"set": "A", "id": "CT-012", "sha256": "1982e5a9baf05d5440060e1756469491a4e5f8a8abadba23e2c913bdb8cdbef2", "sec": 4.069, "voice": "Eddy (日本語（日本）)"}
+{"set": "U1", "id": "U-001", "sha256": "37a3ba4bed04d9c86926bf4f91b8f9f0604846db1e23d9821d0e6a1b2c006ffa", "sec": 5.553, "voice": "Kyoko"}
+{"set": "U1", "id": "U-002", "sha256": "24aedec89a3663f8775c99b9b4a0121158e3feb84e871e1a1362bbd10b32e92e", "sec": 4.97, "voice": "Eddy"}
+{"set": "U1", "id": "U-003", "sha256": "db6ad9d5ba30a0dddea2ea331e1174710a647c68b36df86ed807f9deded687cd", "sec": 4.404, "voice": "Reed"}
+{"set": "U1", "id": "U-004", "sha256": "91673703f6adbaa94bde3b760dbfd12bbbc2c3da916195e4213b265b672752e3", "sec": 4.138, "voice": "Flo"}
+{"set": "U1", "id": "U-005", "sha256": "6e807b01aa7231647d1a98172b71c8bc6c7bd57c12d7333c894450870ba7eb40", "sec": 5.352, "voice": "Rocko"}
+{"set": "U1", "id": "U-006", "sha256": "00d35d1cd9518316a8c6a3f8f1dea94c295e64d2b81f2ed439e515053869fee1", "sec": 5.005, "voice": "Sandy"}
+{"set": "U1", "id": "U-007", "sha256": "3ad8764b8f4d34f568a129b59841a7926956615081911d5a60060b358733b2e9", "sec": 4.704, "voice": "Shelley"}
+{"set": "U1", "id": "U-008", "sha256": "b75c7f7c4f457f9744d3af7a3e070468e53261abcd21da7f75a32f67ec41d77d", "sec": 5.583, "voice": "Grandma"}
+{"set": "U1", "id": "U-009", "sha256": "f82db6b0b9e68e4f55165663b32e6903045dbaa5c7d62e3e7e001933f67b23f3", "sec": 4.409, "voice": "Grandpa"}
+{"set": "U1", "id": "U-010", "sha256": "7cee6bfcdde6f7ae19d20161cd67233a840058bf87d412bcb53a7310197f088b", "sec": 3.501, "voice": "Kyoko"}
+{"set": "U1", "id": "U-011", "sha256": "c7ffe7ac25a4bdb9eeeeb3aae60163c92184cb248d254f5e907f84b2fcf8b7ba", "sec": 4.057, "voice": "Eddy"}
+{"set": "U1", "id": "U-012", "sha256": "a23c38c9692bcf1b525e287142786441d60c8f60752ad4247f3c97b583237f22", "sec": 4.299, "voice": "Reed"}
+{"set": "U1", "id": "U-013", "sha256": "3c5caed3ed8c0648aa89d1cd6f7072fdc453cb114db7d21f2566431bdf34f5eb", "sec": 4.27, "voice": "Flo"}
+{"set": "U1", "id": "U-014", "sha256": "684c8dcd5159c2345a4660c54041411a4c7965ed4dfa40294f73e0da866ac52a", "sec": 4.392, "voice": "Rocko"}
+{"set": "U1", "id": "U-015", "sha256": "f3547154bc97a8cdf472c49670ec76fb974e5e88b0f632e58f97a8e94b14b3f4", "sec": 5.195, "voice": "Sandy"}
+{"set": "U1", "id": "U-016", "sha256": "ba5bf5c4a777e8705405d03d447f7d5d4ca888de12e5a7052ca3709e5ef77c81", "sec": 3.194, "voice": "Shelley"}
+{"set": "U1", "id": "U-017", "sha256": "365f0def518659cb0943f4ddac0f06fde206a7f94391bd94843fb26c150f88b1", "sec": 4.323, "voice": "Grandma"}
+{"set": "U1", "id": "U-018", "sha256": "dac1b43bed232ccd40977d763d4aa385fa6338d58293fa4d72ae8f80729ce15c", "sec": 5.538, "voice": "Grandpa"}
+{"set": "U1", "id": "U-019", "sha256": "54ff62c183f7b6c3fe04431b7f9ae86d39c20d0f704a1f3b969705aec6851ae5", "sec": 3.317, "voice": "Kyoko"}
+{"set": "U1", "id": "U-020", "sha256": "7a44e2dced1a11418a629dd6d662be6dffd6891aa4c0c526a3362fd5208073fb", "sec": 4.154, "voice": "Eddy"}
+{"set": "U1", "id": "U-021", "sha256": "28a13bbd1aa2817de722d058059ab6fd48752a81ab2889fc6a9601bd95e7fcce", "sec": 5.098, "voice": "Reed"}
+{"set": "U1", "id": "U-022", "sha256": "b54d9e4b535cf336062f143f7c71d1da871b741b96bc07a61d8cf406708fd574", "sec": 4.501, "voice": "Flo"}
+{"set": "U1", "id": "U-023", "sha256": "1c65591ebf8011f7d50b24b129bfefab9a8ae244a06ea02381f3486490870233", "sec": 3.976, "voice": "Rocko"}
+{"set": "U1", "id": "U-024", "sha256": "38cfb42e4ea2ed18713c8197284c58760a79aab013886b21306543cdc67f949a", "sec": 4.069, "voice": "Sandy"}
+{"set": "U1", "id": "U-025", "sha256": "5bafe78963dbd9af8d2c250a3b3ba63a7285262f909e5852325f3bd524173e91", "sec": 4.126, "voice": "Shelley"}
+{"set": "U1", "id": "U-026", "sha256": "fe076e649734e70b8a43856439412e02d5785cd6121b984345266e8ea832ab69", "sec": 4.323, "voice": "Grandma"}
+{"set": "U1", "id": "U-027", "sha256": "df663a89d95d5e37a08ed986c73585d7ed8d9745f915f098d866a0ee4eea035b", "sec": 3.745, "voice": "Grandpa"}
+{"set": "U1", "id": "U-028", "sha256": "07625cbb4efd4530a834dbdca76c3348b8e4f1a53d2001b875bafa9812a59cf6", "sec": 3.784, "voice": "Kyoko"}
+{"set": "U1", "id": "U-029", "sha256": "ea70c3d9b9debfb08519140f6919eb16268087cffaaa3d86c960edfff91da7fa", "sec": 3.721, "voice": "Eddy"}
+{"set": "U1", "id": "U-030", "sha256": "bf92861e730c3f964adacdf4e769e721060ed7f570aa1d07b1c1e61417615084", "sec": 4.23, "voice": "Reed"}
+{"set": "U1", "id": "U-031", "sha256": "3606bc66913cd6df9a3f6abc7e0fe70a0ddace924f0be202824005729ac8587b", "sec": 3.664, "voice": "Flo"}
+{"set": "U1", "id": "U-032", "sha256": "8bc1e9c96228ec9f978cb21170d2535647ae3cdb030447b3650fb7ba8ad395f5", "sec": 2.94, "voice": "Rocko"}
+{"set": "U1", "id": "U-033", "sha256": "8d62ed0368d6ce1e2f8a358cdaaa4ea171a104e3bb42f1b61d3ab156ab488b7a", "sec": 3.386, "voice": "Sandy"}
+{"set": "U1", "id": "U-034", "sha256": "37fb2ffecae1996057b9cfd60fc2e12d6ed0ef1b3f965ac8bfcb79500cfe5fdb", "sec": 3.514, "voice": "Shelley"}
+{"set": "U1", "id": "U-035", "sha256": "96eb31117431efa5ba34f0f84fcffab92043f4c9a1951f22c3c7d4f513488e08", "sec": 2.674, "voice": "Grandma"}
+{"set": "U1", "id": "U-036", "sha256": "9746d068f5e660440b55799d70b71ad2b900f76365fc54b5e4480382d03e564b", "sec": 4.196, "voice": "Grandpa"}
+{"set": "U1", "id": "U-037", "sha256": "3c90398b9bb2aa7444c013febd500237c1c9ede65bf6798771ca8e6e54e337a2", "sec": 2.388, "voice": "Kyoko"}
+{"set": "U1", "id": "U-038", "sha256": "ee9d67562482f1824db50febaf3f22e070a7e757a1764c151c2a41bad7e94eaf", "sec": 4.901, "voice": "Eddy"}
+{"set": "U1", "id": "U-039", "sha256": "ffefce52f33a72e78f67a60508310edd5a15ec4044d67006a05c56ef5def2a69", "sec": 4.589, "voice": "Reed"}
+{"set": "U1", "id": "U-040", "sha256": "c7b2f935703227f99c081c0cbd393c83e1f127382093dbb8fd67941ef468d304", "sec": 4.346, "voice": "Flo"}
+{"set": "U1", "id": "U-041", "sha256": "fc41f8774b16bc6a05e7b7dc4b9b779d4f998e6c258ab2e859f2a4c395f7cb8f", "sec": 5.098, "voice": "Rocko"}
+{"set": "U1", "id": "U-042", "sha256": "29d2e536b03c18cc484c34102aee5ebfa4951a4f1678ce5050ed36e168557ae8", "sec": 4.346, "voice": "Sandy"}
+{"set": "U1", "id": "U-043", "sha256": "96cd3be48f05a3a82668f102cda64991c3a5cc01e62dc893768c26fb1a505a7f", "sec": 5.56, "voice": "Shelley"}
+{"set": "U1", "id": "U-044", "sha256": "83cdd7f639bdddc37a293b202d55b60c5834a737456486d25aef5e120edec6da", "sec": 4.443, "voice": "Grandma"}
+{"set": "U1", "id": "U-045", "sha256": "654a8760f7c6d3583b29da6e5992cbe030e5e6deb7f669132ccb25bb2f619d06", "sec": 4.416, "voice": "Grandpa"}
+{"set": "U1", "id": "U-046", "sha256": "ffb481922d2dbd3afce3c9b7e4bba745d5fc0cb89207c2a0aafaabb33f7aacbd", "sec": 3.176, "voice": "Kyoko"}
+{"set": "U1", "id": "U-047", "sha256": "f6ffcdf335f8201a3dcf5e31788cb2090dff8d607f152dbdf3c39d497b4196ee", "sec": 4.981, "voice": "Eddy"}
+{"set": "U1", "id": "U-048", "sha256": "d1905997de4cd10182826ea44f09a0e1b81f6f03899d2c4dd3429e6f10dad40f", "sec": 5.41, "voice": "Reed"}
+{"set": "U2", "id": "U-001", "sha256": "0e4cd86be3df65a19e731fb499fee0b7bb9106260b2fdb56f822e92faa384e86", "sec": 5.976, "voice": "Rocko"}
+{"set": "U2", "id": "U-002", "sha256": "20f6dd77fdfe25135c86f113df9d79c5b86c11d2497dd96668f66565962c881e", "sec": 4.97, "voice": "Sandy"}
+{"set": "U2", "id": "U-003", "sha256": "0ab63d3262c15e2b892678db4dd47e3019033a81ac7bb0e594006ba93d9e544f", "sec": 4.404, "voice": "Shelley"}
+{"set": "U2", "id": "U-004", "sha256": "3856e049e3e65c3e09c3458ce757bfa266e8a5cf559377fd67957c03b3105759", "sec": 4.138, "voice": "Grandma"}
+{"set": "U2", "id": "U-005", "sha256": "2ea105c0c16b8a657019a1e965d4704852786c522d05c1b3025b031b0936f373", "sec": 5.352, "voice": "Grandpa"}
+{"set": "U2", "id": "U-006", "sha256": "65c7051a95aaf3040b619029074de68b90a02b2171191622466b949f4de5c5e5", "sec": 4.68, "voice": "Kyoko"}
+{"set": "U2", "id": "U-007", "sha256": "6947cf9edbcef37aae733f4d635fe32125dfb94c364f9600ae87ad87f880deab", "sec": 4.704, "voice": "Eddy"}
+{"set": "U2", "id": "U-008", "sha256": "8a7a78ca427669e01ffceab91ff1015a746ecae39578c2d7876d89f0edfc66d2", "sec": 5.583, "voice": "Reed"}
+{"set": "U2", "id": "U-009", "sha256": "dc28e71cdc6d5d196392f034e28dc6251f14835fad11a98079094abbb4dca255", "sec": 4.409, "voice": "Flo"}
+{"set": "U2", "id": "U-010", "sha256": "88f070f9a7aa5e48b4068085da50692da7e4c57e9d17a2fa2b6a22e5f039abe4", "sec": 3.483, "voice": "Rocko"}
+{"set": "U2", "id": "U-011", "sha256": "389004d1a6f16cb630191d4d98722a48f03fcdaef1a31adddc2fa067e48e1989", "sec": 4.057, "voice": "Sandy"}
+{"set": "U2", "id": "U-012", "sha256": "aa066110d08ffc4096dfebfb1020ef376f3c423b53b8d2fb8ec59df230060add", "sec": 4.299, "voice": "Shelley"}
+{"set": "U2", "id": "U-013", "sha256": "856a1e67c69fac93657b2fe160b7366c3d73d905e66c313364394a1792ff2bcc", "sec": 4.27, "voice": "Grandma"}
+{"set": "U2", "id": "U-014", "sha256": "65ca0e83069bf2395a2291b274bc0b30a819f7b16691980e16ab60fbae8e4f16", "sec": 4.392, "voice": "Grandpa"}
+{"set": "U2", "id": "U-015", "sha256": "6596fd485a38b56a8d24ed17f4dbf8fc60083cee6573f8fa4b929385c731b919", "sec": 4.593, "voice": "Kyoko"}
+{"set": "U2", "id": "U-016", "sha256": "b698afeb6c54d668cd6d046c691c87a42823d89428ad18ae09d64c06712c3394", "sec": 3.195, "voice": "Eddy"}
+{"set": "U2", "id": "U-017", "sha256": "80ad70ce3794d0a47f3cbc831e2055ba54092bb68db00b568607cc3d1cf8a2d2", "sec": 4.323, "voice": "Reed"}
+{"set": "U2", "id": "U-018", "sha256": "e4632f8503e148b79646cc634b4c554cf543f4e005d69798239a12654a736abd", "sec": 5.537, "voice": "Flo"}
+{"set": "U2", "id": "U-019", "sha256": "1fd54deaaf38ae91803a568e26765898f4531b11ab5a26c0fd2cdb4403f28446", "sec": 3.802, "voice": "Rocko"}
+{"set": "U2", "id": "U-020", "sha256": "61634fbc4f55094acd5b334ecfa5fadd27660a7a20fd0ac9db2d3d4f909268ee", "sec": 4.154, "voice": "Sandy"}
+{"set": "U2", "id": "U-021", "sha256": "32c54d235629a4fd9d0ae635555efbffd69730ed3b8bd5c86d0be27d0678e32e", "sec": 5.098, "voice": "Shelley"}
+{"set": "U2", "id": "U-022", "sha256": "21db3f41d571f07e37dadb180d5232346a8f0abc91bb66e843dfcde1f3fd5b57", "sec": 4.501, "voice": "Grandma"}
+{"set": "U2", "id": "U-023", "sha256": "e761ab8397cd9df865b1ed6db1ab8666b46c27e4c58cbaa4ca9a7100c2667e54", "sec": 3.976, "voice": "Grandpa"}
+{"set": "U2", "id": "U-024", "sha256": "979f8e89c0f3572e1dcde0b21004f72462ce683ae388604632dfbbe3e011c7ec", "sec": 4.132, "voice": "Kyoko"}
+{"set": "U2", "id": "U-025", "sha256": "1dd0936da8952c46358ad32c5abf8a9ff8a001b64716e0e55e7bdc5fd7d540ce", "sec": 4.126, "voice": "Eddy"}
+{"set": "U2", "id": "U-026", "sha256": "e5e7b9ddd067df675239e14adeaf49dc78d045f632b140e2b7f98f0b0d542b58", "sec": 4.323, "voice": "Reed"}
+{"set": "U2", "id": "U-027", "sha256": "ed07ea002a8cacbc31bd5b94ce4d518ab9a90b14bf9de6fa5cbaa0735f506d9c", "sec": 3.745, "voice": "Flo"}
+{"set": "U2", "id": "U-028", "sha256": "bddb7aa2e01d008856d123a06b7151a054a1dcc38b552cc49be659241bbad83d", "sec": 4.346, "voice": "Rocko"}
+{"set": "U2", "id": "U-029", "sha256": "773be026051ee43d6154c4d755758c6cf8189f83b8495b8d1219c81a44ab573b", "sec": 3.721, "voice": "Sandy"}
+{"set": "U2", "id": "U-030", "sha256": "b93a3f193b6a144f8ffdde34c4f3f839859143cee61f6e3f496cac7ac0f27b66", "sec": 4.23, "voice": "Shelley"}
+{"set": "U2", "id": "U-031", "sha256": "b67df22f1a43b6eec5b91f5ae286a49da18b3b6871161546a2ab1fddbb0daaf0", "sec": 3.664, "voice": "Grandma"}
+{"set": "U2", "id": "U-032", "sha256": "f83d233fa744b049bbb399b02b09d8ce7352ed325a4604a04698cefa5a4342d7", "sec": 2.94, "voice": "Grandpa"}
+{"set": "U2", "id": "U-033", "sha256": "9bdac34b15da374804f8fdf1ec869515ea8653313352d997dc30997413a0221a", "sec": 3.247, "voice": "Kyoko"}
+{"set": "U2", "id": "U-034", "sha256": "1b14d5201bc573c6780f366829413a9c047400b18cca28706a15a03dec217d1a", "sec": 3.514, "voice": "Eddy"}
+{"set": "U2", "id": "U-035", "sha256": "a5817c026aa94efe4afa63fb61fe76ee5a5500866dac7bb2d73baa98023cbbdf", "sec": 2.675, "voice": "Reed"}
+{"set": "U2", "id": "U-036", "sha256": "e8c0ea2bca18b2a15163115554edc507b60b7d54e7ad9e8357a216e613efad8e", "sec": 4.196, "voice": "Flo"}
+{"set": "U2", "id": "U-037", "sha256": "6786cf5af430ad7df0d87686228be520e401c4e192ceb69bc8c415c44ed95ef0", "sec": 2.669, "voice": "Rocko"}
+{"set": "U2", "id": "U-038", "sha256": "dbb9d79e9e7348199e074b2965c17dd5c62d4ea369bda7b247ef043df87f42b6", "sec": 4.901, "voice": "Sandy"}
+{"set": "U2", "id": "U-039", "sha256": "6f1694b573c1724fad4261dc630b398bffe593a36412b9e6eaf8e5668b23054b", "sec": 4.589, "voice": "Shelley"}
+{"set": "U2", "id": "U-040", "sha256": "0c5aecdf182e4f9233711312a56abc0459915e79089a218b8822efb048ba158d", "sec": 4.346, "voice": "Grandma"}
+{"set": "U2", "id": "U-041", "sha256": "4d08092c060128f744c971d6c24799439d3b14622b07cae96e15c260d3a94b75", "sec": 5.098, "voice": "Grandpa"}
+{"set": "U2", "id": "U-042", "sha256": "c1f25f797918bcfe04d26bea3b30dfddfa86727db4bd4fee1b10e125fc3ee910", "sec": 4.152, "voice": "Kyoko"}
+{"set": "U2", "id": "U-043", "sha256": "71cd480b5cbaedf06f6441ca5977e866e8ee65209935a50e4c7ed637bdb00c68", "sec": 5.56, "voice": "Eddy"}
+{"set": "U2", "id": "U-044", "sha256": "72429392cf59bec4cc3175b3bd8f700248b2fe872dfcffa414dddeee1ed34da1", "sec": 4.443, "voice": "Reed"}
+{"set": "U2", "id": "U-045", "sha256": "ca245fd4d206caa61da5dca14e80d0bc10bc14b53e879b833d033d5ba3711cc0", "sec": 4.416, "voice": "Flo"}
+{"set": "U2", "id": "U-046", "sha256": "dce2a93b150de7e8322e1e682a5b90379264446c9de68713ca6581a489db743a", "sec": 3.461, "voice": "Rocko"}
+{"set": "U2", "id": "U-047", "sha256": "038deb3fbdc737dc9529c26b0fa4743bfe1389e583398a57517afa8600467ba8", "sec": 4.982, "voice": "Sandy"}
+{"set": "U2", "id": "U-048", "sha256": "086d9244f05357f2c024f3656c1b5eb324552c9b5eb95a7921a34fbf9511f325", "sec": 5.41, "voice": "Shelley"}
+{"set": "UN", "id": "U-001", "sha256": "20ccd7be9314fca73b9fad7b126da89a5f558f693ed5f8d8c40bdeebde8b214c", "sec": 5.553, "voice": "Kyoko"}
+{"set": "UN", "id": "U-002", "sha256": "d7089392c972fa62c13bb7a0ee9b8a15e8d6371e252e022b17ab9c4a96d609a9", "sec": 4.97, "voice": "Eddy"}
+{"set": "UN", "id": "U-003", "sha256": "4f06e60b8a8d9ca5eb31e8d382cae15e20ef3f83de64cadff53c0e0f7d61364a", "sec": 4.404, "voice": "Reed"}
+{"set": "UN", "id": "U-004", "sha256": "32dca988629b69d50fb046aae5f9e6efaac6ed90db5e2d1d08a04a9dfb0f8ac0", "sec": 4.138, "voice": "Flo"}
+{"set": "UN", "id": "U-005", "sha256": "08154fade5043d512891a22f72b17192cb623802523d956d811bd488352e089e", "sec": 5.352, "voice": "Rocko"}
+{"set": "UN", "id": "U-006", "sha256": "741574cae229590d998667ba45f013347cb1789c74c9b0775e1a933e91e9d178", "sec": 5.005, "voice": "Sandy"}
+{"set": "UN", "id": "U-007", "sha256": "0057e29ea89eed729497fadd53b8d5b8875d20aa7a9b0e2128b03b8f939eaba2", "sec": 4.704, "voice": "Shelley"}
+{"set": "UN", "id": "U-008", "sha256": "d4ce6a602c53e39e9eae0378906b187a7bbdb60be3d8203a791524771e5b9c5d", "sec": 5.583, "voice": "Grandma"}
+{"set": "UN", "id": "U-009", "sha256": "3694802e00b57503cc7821cf46dfe5f419985cc8348b7f06b3babfe59d221f41", "sec": 4.409, "voice": "Grandpa"}
+{"set": "UN", "id": "U-010", "sha256": "052ef5eea00137e8d1be36c9b701d72b65eb6a6093e12fe040ff74762d80af80", "sec": 3.501, "voice": "Kyoko"}
+{"set": "UN", "id": "U-011", "sha256": "1656716c0b1fd7ed6ded279f6a621a2ead9d3d296b2b53385a2ba4c1d6865463", "sec": 4.057, "voice": "Eddy"}
+{"set": "UN", "id": "U-012", "sha256": "f1d24ca6d7a4eecf8839711b6d5697f5b69fb985ff1efb2ddf49b90e8a310a2d", "sec": 4.299, "voice": "Reed"}
+{"set": "UN", "id": "U-013", "sha256": "b86d40afcff5c04337d7a9d88e08506c4f28f94aad369040b4d34d8c3669fe76", "sec": 4.27, "voice": "Flo"}
+{"set": "UN", "id": "U-014", "sha256": "2eabce19006408c6668a3624c97aef4c78e4f7191e0a86c81d62f820f5a5e034", "sec": 4.392, "voice": "Rocko"}
+{"set": "UN", "id": "U-015", "sha256": "49b03f45b475955e2b4577a78159cbfcabe2188641a78999206f20aa1087cea5", "sec": 5.195, "voice": "Sandy"}
+{"set": "UN", "id": "U-016", "sha256": "f6f3ab341eb0a5704732f6d405c5bc274fc1bb472e665a48ec18b7a4ad769d1f", "sec": 3.194, "voice": "Shelley"}
+{"set": "UN", "id": "U-017", "sha256": "d7cd6448674c292c103be2b2ea39b7bb69b8e7201d04a451339c455408330f58", "sec": 4.323, "voice": "Grandma"}
+{"set": "UN", "id": "U-018", "sha256": "51717dab04631041a9bb08fe5d6883edf81882b4da16728580d2b375e0b0c16f", "sec": 5.538, "voice": "Grandpa"}
+{"set": "UN", "id": "U-019", "sha256": "44ae538e5831028087ee14e4ca54c9d0a89b0a2f95523dadfff32fa18b92575f", "sec": 3.317, "voice": "Kyoko"}
+{"set": "UN", "id": "U-020", "sha256": "9c6e15e0f925c59b7649fee4c1d14b99627665caf91434964e4f6345653f314c", "sec": 4.154, "voice": "Eddy"}
+{"set": "UN", "id": "U-021", "sha256": "a3cecd824b0f0fc30357da360c67432554cc58223ad6f88d125d7636afadd40e", "sec": 5.098, "voice": "Reed"}
+{"set": "UN", "id": "U-022", "sha256": "252fc3002ef7380f0fb466b415f24945ab5ec26a0400681cb585b9db863b00c9", "sec": 4.501, "voice": "Flo"}
+{"set": "UN", "id": "U-023", "sha256": "8e341e934681c464f10a7f15aeeca5c956c4247c11dac5748ac4425766f1dcc7", "sec": 3.976, "voice": "Rocko"}
+{"set": "UN", "id": "U-024", "sha256": "7809a71364bc6c2b35a55faf70c2acd09ab2bab19a2e91b19e3d5050fb37b04a", "sec": 4.069, "voice": "Sandy"}
+{"set": "UN", "id": "U-025", "sha256": "02477cb680d8dc0c161d004aaf6bf756115e7ffadfd9c0cad410fb3e59381e18", "sec": 4.126, "voice": "Shelley"}
+{"set": "UN", "id": "U-026", "sha256": "ce42546f087236c8824384931547b3e1db383a119826b355e7072cdf0173b8b4", "sec": 4.323, "voice": "Grandma"}
+{"set": "UN", "id": "U-027", "sha256": "bf3799d1f6a52a6c24df3cbc895c7d2f3207df2d67241f01e9c1ede45eede038", "sec": 3.745, "voice": "Grandpa"}
+{"set": "UN", "id": "U-028", "sha256": "7642bce6f6749c97a1f3ece4c64c7b6287736fd387cead7dc5e72ab259d5c36b", "sec": 3.784, "voice": "Kyoko"}
+{"set": "UN", "id": "U-029", "sha256": "feff54984ae56c3b284b1003459ec67bc540a5e937e9b2d9a36dc65da41e4eb8", "sec": 3.721, "voice": "Eddy"}
+{"set": "UN", "id": "U-030", "sha256": "38620a2c5f4edf7fa31961b06fe6bcb7443af7af2f307f84ff9bae37ca962545", "sec": 4.23, "voice": "Reed"}
+{"set": "UN", "id": "U-031", "sha256": "cf5acceea3688af6371ba26b49e981d69b57a9c0d5fe23845fb25584f3ade3de", "sec": 3.664, "voice": "Flo"}
+{"set": "UN", "id": "U-032", "sha256": "0b4fd6bfade993c67cb883b9515ec519c54b2d24ee2be9711f97499310ba4e17", "sec": 2.94, "voice": "Rocko"}
+{"set": "UN", "id": "U-033", "sha256": "c686f51e4dfd58a9959e319b44619dcc48bec157bc7390a60acaa5712dc4eeb4", "sec": 3.386, "voice": "Sandy"}
+{"set": "UN", "id": "U-034", "sha256": "bcae3428509c0352563691a7db142ccee966b2b394e7408a2f969b54bb66395a", "sec": 3.514, "voice": "Shelley"}
+{"set": "UN", "id": "U-035", "sha256": "f77527422cf5f0fc2662eb92e1bec448b6015d1415e614c9b7e0031989a8a602", "sec": 2.674, "voice": "Grandma"}
+{"set": "UN", "id": "U-036", "sha256": "f390a39c8a3b2ff17d5646f696b920ac866fec4adf4bda294caa248cd5c586d2", "sec": 4.196, "voice": "Grandpa"}
+{"set": "UN", "id": "U-037", "sha256": "ae4484c7ea2afc83a5c5f0a5058929b826208336f7060f833486f0d214858939", "sec": 2.388, "voice": "Kyoko"}
+{"set": "UN", "id": "U-038", "sha256": "68ae2b94ce155ccda92ba45408e1345b99144350b5308baf7c01e3fce7cbfae8", "sec": 4.901, "voice": "Eddy"}
+{"set": "UN", "id": "U-039", "sha256": "66cb40de28a2dddf2219bcc6f6a206e9b421f7b167dc7e14f2e3518a212b2dde", "sec": 4.589, "voice": "Reed"}
+{"set": "UN", "id": "U-040", "sha256": "5460e42f6c31feba4a4c8bd5f84614c86ca987b2b786bcb30a8d80ef5ffe3eea", "sec": 4.346, "voice": "Flo"}
+{"set": "UN", "id": "U-041", "sha256": "d4420382fee48df196401bab8d1df648cabb066e26186491276a928a7a0800bf", "sec": 5.098, "voice": "Rocko"}
+{"set": "UN", "id": "U-042", "sha256": "559f7b98298b81f7b0953f42f2e7639f672576659eb1b3a20d42af43809c377c", "sec": 4.346, "voice": "Sandy"}
+{"set": "UN", "id": "U-043", "sha256": "653e70929f5d3a8c467a7cbc4d7f8120e51c31882a17c7cde597b55a22913caf", "sec": 5.56, "voice": "Shelley"}
+{"set": "UN", "id": "U-044", "sha256": "47637a43a6c4e17a6a3d61130bd50e0ca87532cab6070f70498e096ba8c3b02e", "sec": 4.443, "voice": "Grandma"}
+{"set": "UN", "id": "U-045", "sha256": "44b0ee0dfd7663eb6057d04971dda92a4f1adea79852e59e2913b32a48c4bd02", "sec": 4.416, "voice": "Grandpa"}
+{"set": "UN", "id": "U-046", "sha256": "85ca92be12ca7493a907dc234ac500d3aa2b378df9b0528462d4505e12eba59f", "sec": 3.176, "voice": "Kyoko"}
+{"set": "UN", "id": "U-047", "sha256": "dd70e21788133c8f47ce871beaf70659ed9218d78463501418bdbe144f9c9591", "sec": 4.981, "voice": "Eddy"}
+{"set": "UN", "id": "U-048", "sha256": "27afde9e190510171d54d7ff0b36eed510c1b49da0235d4119ac6315d76a3011", "sec": 5.41, "voice": "Reed"}
+{"set": "N", "id": "zero", "sha256": "262d1f34f300560a4c82ba8127ddea9e1d72946f187fdbd3e8f70ee096077aec", "sec": 5.0, "voice": null}
+{"set": "N", "id": "white50", "sha256": "31e3437149eff97116ef7aa284bfe18f1c1a08fe5f2deb334dcdbe5872abd2a7", "sec": 5.0, "voice": null}
+{"set": "N", "id": "white30", "sha256": "1a1ef389aea734ec369989c29050bbc0d51f3bea65543ce5dfe7687b525261e4", "sec": 5.0, "voice": null}
+{"set": "N", "id": "pink40", "sha256": "c5983e9872800c2fb7e93dbbe7c3b65505dbee816a1f348ae23c0210d712d307", "sec": 5.0, "voice": null}
+{"set": "N", "id": "pink25", "sha256": "0dc2f8be7a56e02569ce7d97e7261fb238d81612c10eb26effcff651b9aaa6b3", "sec": 5.0, "voice": null}
+{"set": "N", "id": "hum60", "sha256": "3a79b8921addd64759f5fff805a86a0cf5b2b945328b160e21c2e97c8216ab12", "sec": 5.0, "voice": null}
+{"set": "N", "id": "clicks", "sha256": "ab7abc46a062a09126069475367ed17d8031d3fc0902871ed3c16919cbf15821", "sec": 5.0, "voice": null}
+{"set": "N", "id": "breath", "sha256": "fa82ea591c6d6ad7ef8aad783f751282175453d2117c6a7063c4c41f4754ca1a", "sec": 5.0, "voice": null}
+{"set": "T1", "id": "T-001", "sha256": "5245e3050f531dee19cda4682b2b652753603ed9de53b9149228bf13eec718cb", "sec": 2.659, "voice": "Kyoko"}
+{"set": "T1", "id": "T-002", "sha256": "06eb5297bdc9f0fd53db831d40d8dfce9e5279b11969d76d8f8d1321f2a0b2ac", "sec": 2.681, "voice": "Eddy"}
+{"set": "T1", "id": "T-003", "sha256": "edce580d0573c9f4ab69eec4519d97c1a2abdcc3e61664f1ce581e917db4889e", "sec": 2.94, "voice": "Reed"}
+{"set": "T1", "id": "T-004", "sha256": "8a6e5b6c1f148c1ad55f98c1fc8e2cb22a7797143a666ad4fab016b7c8600f25", "sec": 2.693, "voice": "Flo"}
+{"set": "T1", "id": "T-005", "sha256": "76270cc9725553846d187d6bf9b29700399a92b57598fc3410cb3c40f08ecfba", "sec": 3.699, "voice": "Rocko"}
+{"set": "T1", "id": "T-006", "sha256": "9836ca254cd7ada0281c6fb24caeac25c67fa00114c579198632350855d0ec21", "sec": 2.651, "voice": "Sandy"}
+{"set": "T1", "id": "T-007", "sha256": "4f6cc23593f70bc6df8ba1142c5337505c9bb3a126e8d2c0d35e4ba714cab269", "sec": 2.882, "voice": "Shelley"}
+{"set": "T1", "id": "T-008", "sha256": "f4106130d2668efc7ed0db218615baa44dfb82fe4a59cb3f5fcff7753e31e7af", "sec": 2.744, "voice": "Grandma"}
+{"set": "T1", "id": "T-009", "sha256": "62625921b653ea4d0df4b163faedf3b14a4e6ac8257c2eff5708b49767cb0aab", "sec": 2.866, "voice": "Grandpa"}
+{"set": "T1", "id": "T-010", "sha256": "740d7cd9e31715f67c6beee5b04cab3e07f68b76471d5a86f12dfa8326eb6204", "sec": 2.799, "voice": "Kyoko"}
+{"set": "T1", "id": "T-011", "sha256": "f2be3e2c25bf0c573d2d7159a0dca63895a87643a3937ebf3220020b6e5869ab", "sec": 2.635, "voice": "Eddy"}
+{"set": "T1", "id": "T-012", "sha256": "ce310e7c1b481b31bb256c96ad0076f9ead33e1bae048854d28ba2dacd21f2be", "sec": 2.732, "voice": "Reed"}
+{"set": "T1", "id": "T-013", "sha256": "ea3d7367e12de6d4aeb39595ca3676e572c01902af99f80390bf2598a2acdb01", "sec": 2.908, "voice": "Flo"}
+{"set": "T1", "id": "T-014", "sha256": "58ca50935650eaa9cf326111f160f63a5dae4e4aff09cbc5e78b08820796960f", "sec": 2.704, "voice": "Rocko"}
+{"set": "T1", "id": "T-015", "sha256": "71e4d21a3c08087d4edac8701e51fe5891e0adb20cd5f86de7bb2fed9f153e52", "sec": 3.236, "voice": "Sandy"}
+{"set": "T1", "id": "T-016", "sha256": "28e9c7c13354f8935a4a2f53becbf056ae9b6e10b7cbe47b1e5f0525a97948da", "sec": 2.565, "voice": "Shelley"}
+{"set": "T1", "id": "T-017", "sha256": "0e4073c9776a9444b8b80f697b91dd34c973d409b394722b05a1adccc5c55c45", "sec": 4.179, "voice": "Grandma"}
+{"set": "T1", "id": "T-018", "sha256": "eb79339a4b0a85b045c7cbeb0eca33a9413cfe584a7071f0fe7be5f9f028252d", "sec": 3.629, "voice": "Grandpa"}
+{"set": "T1", "id": "T-019", "sha256": "5fb9f0c31319b7ac63d89f1e0a825a44f879d69d8d41a81f8442e6d59e169341", "sec": 3.972, "voice": "Kyoko"}
+{"set": "T1", "id": "T-020", "sha256": "c34d66bcff9119c530d79492ce4da18e27f1194b46c28fc04f3f16ec85427bc2", "sec": 2.605, "voice": "Eddy"}
+{"set": "T1", "id": "T-021", "sha256": "ad9eddc31d8948f06b8fa57e2f4c076b9556de2e50c4e285b51fc4d07659b38b", "sec": 2.75, "voice": "Reed"}
+{"set": "T1", "id": "T-022", "sha256": "872ee251d0ea73363d61b4e0eaef760b79136621c049ffd4808684afacffdf9d", "sec": 3.375, "voice": "Flo"}
+{"set": "T1", "id": "T-023", "sha256": "999cca915c0ad20fa52b217682cf057a4ebe088360954c0887c91ffd91dd1e3f", "sec": 2.784, "voice": "Rocko"}
+{"set": "T1", "id": "T-024", "sha256": "e495ebd4821af3b4076097352e7fd10bb10ff8e667e2a689e7d0a6f35cd99f58", "sec": 3.248, "voice": "Sandy"}
+{"set": "T1", "id": "T-025", "sha256": "08252f1020a073c8d91b016c1c3d31c25eca7a1ce1775476c5c22c3d897f40d6", "sec": 2.929, "voice": "Shelley"}
+{"set": "T1", "id": "T-026", "sha256": "531ea705d3b460954dd9bfdb5ac9ee7527af19af59d1044dee39c29c035c99b2", "sec": 3.611, "voice": "Grandma"}
+{"set": "T1", "id": "T-027", "sha256": "fb258dd5a51c49be5c7d5f0f1e886db906672ae464b66d9a0cd25692ce257835", "sec": 3.509, "voice": "Grandpa"}
+{"set": "T1", "id": "T-028", "sha256": "d87afbaadf5d0733b8a8b1570e74deec5c876d0b3d92830aa335cad963449083", "sec": 3.043, "voice": "Kyoko"}
+{"set": "T2", "id": "T-001", "sha256": "fc28b3b1e7cf605ee228d789f46c2e43da2ab316766db6d3fca8af3f87258a99", "sec": 2.866, "voice": "Rocko"}
+{"set": "T2", "id": "T-002", "sha256": "b0b2c66756421f48308f73155645900f4974b27eeef280e79a9fdb6409d9a4f5", "sec": 2.68, "voice": "Sandy"}
+{"set": "T2", "id": "T-003", "sha256": "e32ab285fa8877ec05ce45214f72758b0d41be039c531b681edaa242a9f30637", "sec": 2.94, "voice": "Shelley"}
+{"set": "T2", "id": "T-004", "sha256": "8e48e0fb2ba9c12cf0ec30a9b98aff7559fcfe188e3f931bba34a6a5f1219c93", "sec": 2.693, "voice": "Grandma"}
+{"set": "T2", "id": "T-005", "sha256": "28ea49efe5553b95199334905b95c8bbbc64d4395bb13a49f2d921ceb833945c", "sec": 3.699, "voice": "Grandpa"}
+{"set": "T2", "id": "T-006", "sha256": "f73dff068a1d35bfb2af1d329ff27d26af563508efe1a272ab5e2a17db5ce61e", "sec": 2.532, "voice": "Kyoko"}
+{"set": "T2", "id": "T-007", "sha256": "b3acff543df3bb1f19d78ce147b51087cdea527160e7e73fa84abb47a1661145", "sec": 2.882, "voice": "Eddy"}
+{"set": "T2", "id": "T-008", "sha256": "64481ab4c08faac04ce8e657a4da0bf3b632c4ecba7756acc4fd6cd0a25ab46e", "sec": 2.744, "voice": "Reed"}
+{"set": "T2", "id": "T-009", "sha256": "834480cfdc1d6dd370fca5e20e19207fe75c8264d99f576d63070c6953cb7d74", "sec": 2.866, "voice": "Flo"}
+{"set": "T2", "id": "T-010", "sha256": "0cd7f3897168b2c0cf06969780e189bc1861b1c27e4e3b632d816666cc1384f6", "sec": 2.888, "voice": "Rocko"}
+{"set": "T2", "id": "T-011", "sha256": "6bf8782884ed442bc991f5643df4ff36f3a58e640d537bbd30ce4f8cb4ec8f10", "sec": 2.635, "voice": "Sandy"}
+{"set": "T2", "id": "T-012", "sha256": "268acdb7052b778ea1f67c2c5770fb0c4ad7312f11d436e2536eead9ddbd694c", "sec": 2.732, "voice": "Shelley"}
+{"set": "T2", "id": "T-013", "sha256": "f0e7fc2e5d60a8b0c2d4d3f09a0b9957f707babbad6c56e52678f2fdbd1541a4", "sec": 2.908, "voice": "Grandma"}
+{"set": "T2", "id": "T-014", "sha256": "99d90bb214d437dd7ca62e85594b203be3ee2da2ece05585c84f53b42c0587de", "sec": 2.704, "voice": "Grandpa"}
+{"set": "T2", "id": "T-015", "sha256": "e019b006b8c109924b001d1b03d78ef6caf58b00db6878410f3056bc9d1e7afb", "sec": 3.004, "voice": "Kyoko"}
+{"set": "T2", "id": "T-016", "sha256": "fa3f1cad5ca7600faa3220ff610a6a9856864c4631937032d3b46227b9d2f929", "sec": 2.565, "voice": "Eddy"}
+{"set": "T2", "id": "T-017", "sha256": "bc38da530f587e7f3930fa1c092f2f41824c7fc29c3d9660c490589fb069e853", "sec": 4.179, "voice": "Reed"}
+{"set": "T2", "id": "T-018", "sha256": "3a402077474af2b7584f580102c5c71bd1445912501e93553d47bb425f462935", "sec": 3.63, "voice": "Flo"}
+{"set": "T2", "id": "T-019", "sha256": "f7b0d45f33874c931354cf51ec4d98698c3a917d766850f6010cc0ce633b5d15", "sec": 4.166, "voice": "Rocko"}
+{"set": "T2", "id": "T-020", "sha256": "91e27d535e702db3974511e879ca37e5e82d9049a9b170e5a15bd68fc5eb84f5", "sec": 2.605, "voice": "Sandy"}
+{"set": "T2", "id": "T-021", "sha256": "82acff5666ec6b1e1f0b394e6607d42ce87f1a4eb6a85892ca219a10a7c302c1", "sec": 2.75, "voice": "Shelley"}
+{"set": "T2", "id": "T-022", "sha256": "278b28fbd74e7a4b4d3ac23bcbab65062eed1962f8c2f179443b5e2b29fa0490", "sec": 3.375, "voice": "Grandma"}
+{"set": "T2", "id": "T-023", "sha256": "516c696e7ca9e2b1f8df253ad79a1eae367bfc4199710295fd47d58586b0122d", "sec": 2.784, "voice": "Grandpa"}
+{"set": "T2", "id": "T-024", "sha256": "2bd98ecb2ad8930f1d46af0b795de36894ea8f8e1af61856fd5095bc93438134", "sec": 2.724, "voice": "Kyoko"}
+{"set": "T2", "id": "T-025", "sha256": "1b98f8e4238d8fecd28837f7493f25f62243fc4ae32f44184f87a040d756b705", "sec": 2.929, "voice": "Eddy"}
+{"set": "T2", "id": "T-026", "sha256": "4227dd0ce6327b41ec2094e47c8dae31c36227e51611fbb2f8deef8dbedeecd4", "sec": 3.611, "voice": "Reed"}
+{"set": "T2", "id": "T-027", "sha256": "cefcb58b32121f0eb1b85e2fd45510236198beff6485e7b1237fae59427e913f", "sec": 3.509, "voice": "Flo"}
+{"set": "T2", "id": "T-028", "sha256": "910dd77b2390628c127fbd2e7eac0561aef6fb42301bb9e77edf886462cb8826", "sec": 3.317, "voice": "Rocko"}
